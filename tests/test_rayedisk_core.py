@@ -517,6 +517,25 @@ def test_beside_a_damaged_efi_partition_raye_makes_its_own():
         assert d["parts"][0]["node"] not in str(plan), "the damaged one is left alone"
 
 
+def test_no_room_beside_a_damaged_efi_partition_is_never_offered():
+    """Room for Raye but not for an EFI partition as well: no card for it,
+    and an answer that asks for it anyway is refused before any write."""
+    gib = next(g / 4 for g in range(100, 800)
+               if option(core.options_for(disk(windows(size_gib=g / 4)), "efi")[0], "shrink"))
+    d = disk(windows(size_gib=gib))
+    d["parts"][0]["findings"] = ["efi-check"]
+    assert not option(core.options_for(d, "efi")[0], "shrink")
+    with pytest.raises(core.Refused):
+        core.plan(d, "efi", answer("shrink", partition="/dev/sda3", keep=int(40 * GIB)), False, [d])
+    # replacing Windows: the same edge
+    small = disk(windows(size_gib=core.RAYE_NEEDS / GIB))
+    assert option(core.options_for(small, "efi")[0], "replace")
+    small["parts"][0]["findings"] = ["efi-check"]
+    assert not option(core.options_for(small, "efi")[0], "replace")
+    with pytest.raises(core.Refused):
+        core.plan(small, "efi", answer("replace", partition="/dev/sda3"), False, [small])
+
+
 def test_an_unfinished_raye_is_replaced_not_made_smaller():
     d = disk([part(1, 2048, 120, fstype="btrfs", label="raye", shrink_minimum=GIB, findings=["unfinished"])])
     options, refused = core.options_for(d)
