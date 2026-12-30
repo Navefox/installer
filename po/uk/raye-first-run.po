@@ -37,7 +37,7 @@ msgstr "Зберегти копію…"
 #. savedBox
 msgctxt "words:savedBox"
 msgid "I saved my recovery key"
-msgstr "Ключ відновлення збережено"
+msgstr "Я зберіг(ла) ключ відновлення"
 
 #. done
 msgctxt "words:done"

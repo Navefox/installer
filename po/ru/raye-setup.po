@@ -382,7 +382,7 @@ msgstr "Windows зашифрована (BitLocker), поэтому Raye не м�
 #. hibernated
 msgctxt "words:hibernated"
 msgid "Windows isn't fully shut down, so Raye can't make room next to it. Start Windows, then hold Shift while you select Shut down in Start, and start from the USB stick again."
-msgstr "Windows не завершила работу полностью, поэтому Raye не может освободить место рядом с ней. Запустите Windows, удерживая Shift, выберите «Завершение работы» в меню «Пуск» и снова запустите ПК с USB-накопителя."
+msgstr "Windows не завершила работу полностью, поэтому Raye не может освободить место рядом с ней. Запустите Windows, затем, удерживая Shift, выберите «Завершение работы» в меню «Пуск» и снова запустите ПК с USB-накопителя."
 
 #. ntfsDirty
 msgctxt "words:ntfsDirty"
