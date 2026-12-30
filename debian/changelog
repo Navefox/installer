@@ -1,3 +1,9 @@
+calamares-settings-raye (4.0.2) resolute; urgency=medium
+
+  * Raye 4.0. The same as 4.0.2~dev1, with its final number.
+
+ -- techoraye <techoraye@users.noreply.github.com>  Wed, 30 Dec 2026 21:24:41 +0000
+
 calamares-settings-raye (4.0.2~dev1) resolute; urgency=medium
 
   * When the small partition the PC starts from (EFI) is damaged, Setup makes
