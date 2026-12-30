@@ -389,6 +389,11 @@ msgctxt "words:ntfsDirty"
 msgid "Windows wasn't shut down properly, so Raye can't make room next to it. Start Windows, then shut it down from the Start menu -- not Sleep, not Restart -- and come back."
 msgstr "Работа Windows была завершена неправильно, поэтому Raye не может освободить место рядом с ней. Запустите Windows, затем завершите работу через меню «Пуск» (не «Сон» и не «Перезагрузка») и вернитесь."
 
+#. efiCheck
+msgctxt "words:efiCheck"
+msgid "The small partition this PC starts from (EFI) is damaged. Raye leaves it as it is and makes one of its own. If Windows has trouble starting, this is why."
+msgstr "Небольшой раздел, с которого запускается этот ПК (EFI), повреждён. Raye оставляет его как есть и создаёт свой. Если Windows плохо запускается, причина в этом."
+
 #. ntfsCheck
 msgctxt "words:ntfsCheck"
 msgid "Windows wants to check this disk first. Start Windows and let it finish. If no check starts, right-click the disk in File Explorer, open Properties, then Tools, and select Check. Then hold Shift while you select Shut down, and start from the USB stick again."
@@ -1084,6 +1089,11 @@ msgctxt "words:folderVideos"
 msgid "Videos"
 msgstr "Видео"
 
+#. folderSavedgames
+msgctxt "words:folderSavedgames"
+msgid "Saved Games"
+msgstr "Сохранённые игры"
+
 #. folderFirefox
 msgctxt "words:folderFirefox"
 msgid "Firefox profile"
@@ -1133,6 +1143,11 @@ msgstr "Заменить %1 и сохранить мои файлы"
 msgctxt "words:diskKeepLine"
 msgid "Your Desktop, Documents, Downloads, Music, Pictures and Videos come with you (%2). Everything else on %1 is deleted."
 msgstr "Папки «Рабочий стол», «Документы», «Загрузки», «Музыка», «Изображения» и «Видео» перейдут вместе с вами (%2). Всё остальное на %1 будет удалено."
+
+#. diskKeepLineGames
+msgctxt "words:diskKeepLineGames"
+msgid "Your Desktop, Documents, Downloads, Music, Pictures, Videos and Saved Games come with you (%2). Everything else on %1 is deleted."
+msgstr "Папки «Рабочий стол», «Документы», «Загрузки», «Музыка», «Изображения», «Видео» и «Сохранённые игры» перейдут вместе с вами (%2). Всё остальное на %1 будет удалено."
 
 #. diskKeepRoom
 msgctxt "words:diskKeepRoom"

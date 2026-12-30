@@ -463,6 +463,11 @@ msgctxt "words:ntfsDirty"
 msgid "Windows wasn't shut down properly, so Raye can't make room next to it. Start Windows, then shut it down from the Start menu -- not Sleep, not Restart -- and come back."
 msgstr "A Windows nem lett szabályosan leállítva, ezért a Raye nem tud helyet csinálni mellette. Indítsa el a Windowst, majd állítsa le a Start menüből -- ne Alvó állapotot és ne Újraindítást válasszon --, és jöjjön vissza."
 
+#. efiCheck
+msgctxt "words:efiCheck"
+msgid "The small partition this PC starts from (EFI) is damaged. Raye leaves it as it is and makes one of its own. If Windows has trouble starting, this is why."
+msgstr "A kis partíció, amelyről ez a gép indul (EFI), sérült. A Raye úgy hagyja, ahogy van, és sajátot készít. Ha a Windows nehezen indul, ez az oka."
+
 # Machine translation (2026-12), please review.
 #. ntfsCheck
 msgctxt "words:ntfsCheck"
@@ -1271,6 +1276,11 @@ msgctxt "words:folderVideos"
 msgid "Videos"
 msgstr "Videók"
 
+#. folderSavedgames
+msgctxt "words:folderSavedgames"
+msgid "Saved Games"
+msgstr "Mentett játékok"
+
 # Machine translation (2026-12), please review.
 #. folderFirefox
 msgctxt "words:folderFirefox"
@@ -1330,6 +1340,11 @@ msgstr "%1 lecserélése a fájljaim megtartásával"
 msgctxt "words:diskKeepLine"
 msgid "Your Desktop, Documents, Downloads, Music, Pictures and Videos come with you (%2). Everything else on %1 is deleted."
 msgstr "Az Asztal, a Dokumentumok, a Letöltések, a Zene, a Képek és a Videók Önnel jönnek (%2). Minden más törlődik innen: %1."
+
+#. diskKeepLineGames
+msgctxt "words:diskKeepLineGames"
+msgid "Your Desktop, Documents, Downloads, Music, Pictures, Videos and Saved Games come with you (%2). Everything else on %1 is deleted."
+msgstr "Az Asztal, a Dokumentumok, a Letöltések, a Zene, a Képek, a Videók és a Mentett játékok Önnel jönnek (%2). Minden más törlődik innen: %1."
 
 # Machine translation (2026-12), please review.
 #. diskKeepRoom

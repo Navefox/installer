@@ -391,6 +391,11 @@ msgctxt "words:ntfsDirty"
 msgid "Windows wasn't shut down properly, so Raye can't make room next to it. Start Windows, then shut it down from the Start menu -- not Sleep, not Restart -- and come back."
 msgstr "O Windows não foi desligado corretamente, então o Raye não pode abrir espaço ao lado dele. Inicie o Windows, desligue-o pelo menu Iniciar (não Suspender nem Reiniciar) e volte."
 
+#. efiCheck
+msgctxt "words:efiCheck"
+msgid "The small partition this PC starts from (EFI) is damaged. Raye leaves it as it is and makes one of its own. If Windows has trouble starting, this is why."
+msgstr "A pequena partição que inicia este PC (EFI) está danificada. O Raye a deixa como está e cria a sua própria. Se o Windows tiver problemas para iniciar, é por isso."
+
 #. ntfsCheck
 msgctxt "words:ntfsCheck"
 msgid "Windows wants to check this disk first. Start Windows and let it finish. If no check starts, right-click the disk in File Explorer, open Properties, then Tools, and select Check. Then hold Shift while you select Shut down, and start from the USB stick again."
@@ -1089,6 +1094,11 @@ msgctxt "words:folderVideos"
 msgid "Videos"
 msgstr "Vídeos"
 
+#. folderSavedgames
+msgctxt "words:folderSavedgames"
+msgid "Saved Games"
+msgstr "Jogos salvos"
+
 #. folderFirefox
 msgctxt "words:folderFirefox"
 msgid "Firefox profile"
@@ -1138,6 +1148,11 @@ msgstr "Substituir %1 e manter meus arquivos"
 msgctxt "words:diskKeepLine"
 msgid "Your Desktop, Documents, Downloads, Music, Pictures and Videos come with you (%2). Everything else on %1 is deleted."
 msgstr "Suas pastas Área de Trabalho, Documentos, Downloads, Música, Imagens e Vídeos vêm com você (%2). Todo o resto em %1 é excluído."
+
+#. diskKeepLineGames
+msgctxt "words:diskKeepLineGames"
+msgid "Your Desktop, Documents, Downloads, Music, Pictures, Videos and Saved Games come with you (%2). Everything else on %1 is deleted."
+msgstr "Suas pastas Área de Trabalho, Documentos, Downloads, Música, Imagens, Vídeos e Jogos salvos vêm com você (%2). Todo o resto em %1 é excluído."
 
 #. diskKeepRoom
 msgctxt "words:diskKeepRoom"
