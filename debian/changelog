@@ -1,3 +1,13 @@
+calamares-settings-raye (4.0.2~dev1) resolute; urgency=medium
+
+  * When the small partition the PC starts from (EFI) is damaged, Setup makes
+    one of its own and leaves the damaged one as it is. Before, the install
+    stopped at its very end. A healthy one is used as before.
+  * "Keep my files" brings the Saved Games folder of Windows along too.
+  * Better Ukrainian and Russian texts (thanks to their translators).
+
+ -- techoraye <techoraye@users.noreply.github.com>  Wed, 30 Dec 2026 13:37:26 +0000
+
 calamares-settings-raye (4.0.1) resolute; urgency=medium
 
   * Setup changes nothing on the disk before the USB stick is checked to the
