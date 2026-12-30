@@ -589,6 +589,17 @@ TestCase {
                             Logic.line(option, mintDisk(), "fr")])
             verify(part.length > 0 && part.indexOf("%") < 0, part)
     }
+    function test_saved_games_of_windows_are_named() {
+        const option = mintDisk().options[1]
+        for (const lang of ["en", "fr", "es", "de", "pt_BR", "it", "uk", "ru", "hu"]) {
+            option.users[0].folders = [{ kind: "documents", files: 2, bytes: gib }]
+            const name = S.t(lang, "folderSavedgames")
+            verify(Logic.line(option, mintDisk(), lang).indexOf(name) < 0, lang)
+            option.users[0].folders.push({ kind: "savedgames", files: 20, bytes: gib })
+            verify(Logic.line(option, mintDisk(), lang).indexOf(name) > 0, lang)
+            compare(Logic.kept(option, lang)[1].label, name)
+        }
+    }
     function test_several_accounts_say_whose_folder() {
         const option = mintDisk().options[1]
         option.users.push({ name: "sam", folders: [{ kind: "music", files: 3, bytes: gib }] })

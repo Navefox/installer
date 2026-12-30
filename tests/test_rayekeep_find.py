@@ -99,6 +99,18 @@ def test_windows_users_leave_out_the_built_in_ones(tmp_path):
     assert [f["kind"] for f in users[0]["folders"]] == ["desktop", "downloads"]
 
 
+def test_windows_keeps_saved_games_and_linux_has_none(tmp_path):
+    write(tmp_path / "Users/Ann/Saved Games/Game/slot1.sav", size=300)
+    folders = keep.windows_users(str(tmp_path / "Users"))[0]["folders"]
+    assert [(f["kind"], f["path"], f["files"]) for f in folders] == [("savedgames", "Saved Games", 1)]
+    assert keep.destination("en", "savedgames", "Ann", False) == "Saved Games"
+    assert keep.destination("fr", "savedgames", "Ann", True) == "Parties enregistrées/Ann"
+    assert set(keep.SAVED_GAMES) == set(keep.FOLDERS)
+    # not one of the folders every new account gets, nor an XDG one
+    assert "savedgames" not in keep.KINDS
+    assert "Saved" not in keep.user_dirs_text("", "en")
+
+
 def test_root_of_a_btrfs_volume_is_found_in_its_subvolume(tmp_path):
     linux_root(tmp_path / "@", "UUID=abcd / btrfs subvol=@ 0 0\nUUID=abcd /home btrfs subvol=@home 0 0\n")
     (tmp_path / "@home").mkdir()

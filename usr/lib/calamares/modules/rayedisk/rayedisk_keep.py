@@ -4,7 +4,7 @@ copied, read back.
 
 Raye keeps the six folders Windows shows under "This PC" (Desktop,
 Documents, Downloads, Music, Pictures, Videos) of every account of the
-other system. Two ways, chosen by rayedisk_core:
+other system, and "Saved Games" of a Windows one. Two ways, chosen by rayedisk_core:
 
  - "home": the other Linux keeps /home on a partition of its own. That
    partition is never written by the disk job. It becomes Raye's /home and
@@ -46,6 +46,14 @@ FOLDERS = {"en": ENGLISH,
                   "music": "Музыка", "pictures": "Изображения", "videos": "Видео"},
            "hu": {"desktop": "Asztal", "documents": "Dokumentumok", "downloads": "Letöltések",
                   "music": "Zene", "pictures": "Képek", "videos": "Videók"}}
+# Only Windows has this folder: many games save there and nowhere else. No
+# XDG name, so it is not one of KINDS and a new account does not get it empty.
+SAVED_GAMES = {"en": "Saved Games", "fr": "Parties enregistrées", "es": "Juegos guardados",
+               "de": "Gespeicherte Spiele", "pt_BR": "Jogos salvos", "it": "Partite salvate",
+               "uk": "Збережені ігри",
+               # Machine translation (2026-12), please review.
+               "ru": "Сохранённые игры", "hu": "Mentett játékok"}
+WINDOWS = dict(ENGLISH, savedgames="Saved Games")
 # Browser profiles keep their place in the home: that is where the browser
 # looks. One account's only, even when several are kept.
 PROFILES = {"firefox": ".mozilla/firefox", "chrome": ".config/google-chrome", "chromium": ".config/chromium"}
@@ -204,7 +212,7 @@ def measure(path):
 def _folders(home, dirs):
     """The kept folders of one home that exist and hold something."""
     folders = []
-    for kind in KINDS:
+    for kind in KINDS + ("savedgames",):
         relative = dirs.get(kind)
         where = real_dir(home, relative) if relative else None
         if where is None:
@@ -248,7 +256,7 @@ def windows_users(users_dir):
         where = real_dir(users_dir, name)
         if where is None:
             continue
-        folders = _folders(where, ENGLISH)
+        folders = _folders(where, WINDOWS)
         if folders:
             users.append({"name": name, "home": name, "folders": folders})
     return users
@@ -268,7 +276,10 @@ def destination(lang, kind, user, several):
     """
     if kind in PROFILES:
         return PROFILES[kind]
-    name = FOLDERS.get(lang, ENGLISH)[kind]
+    if kind == "savedgames":
+        name = SAVED_GAMES.get(lang, SAVED_GAMES["en"])
+    else:
+        name = FOLDERS.get(lang, ENGLISH)[kind]
     if not several:
         return name
     user = str(user).replace("/", "_").strip()

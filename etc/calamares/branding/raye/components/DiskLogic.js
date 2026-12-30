@@ -152,12 +152,19 @@ function title(option, disk, lang) {
     return ""
 }
 
+// only an account of Windows has a "Saved Games" folder
+function keepsGames(option) {
+    return (option.users || []).some(function (user) {
+        return (user.folders || []).some(function (folder) { return folder.kind === "savedgames" })
+    })
+}
+
 function line(option, disk, lang) {
     switch (option.mode) {
     case "shrink": return S.t(lang, "diskShrinkLine", [systemName(option, lang)])
     case "free": return S.t(lang, "diskFreeLine", [size(option.bytes, lang)])
     case "replace": return S.t(lang, "diskReplaceLine", [systemName(option, lang), size(option.bytes, lang)])
-    case "keep": return S.t(lang, "diskKeepLine", [systemName(option, lang), size(option.size, lang)])
+    case "keep": return S.t(lang, keepsGames(option) ? "diskKeepLineGames" : "diskKeepLine", [systemName(option, lang), size(option.size, lang)])
     case "erase": return S.t(lang, disk.empty ? "diskEmptyLine" : "diskEraseLine")
     }
     return ""
