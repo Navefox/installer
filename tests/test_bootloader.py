@@ -208,10 +208,31 @@ def test_uefi_normal_path_runs_once_and_logs_path(tmp_path):
     assert result is None
     gi_calls = [c for c in calls if c[0] == "grub-install"]
     assert len(gi_calls) == 1
+    assert calls.index(["mount", "-o", "remount,rw", "/boot/efi"]) < calls.index(gi_calls[0])
     assert "--no-nvram" not in gi_calls[0]
     assert "--removable" not in gi_calls[0]
     assert any("grub-mkconfig" == c[0] for c in calls)
     assert any("normal" in line.lower() and "nvram" in line.lower() for line in logs["debug"])
+
+
+def test_uefi_read_only_esp_is_remounted_before_grub_install(tmp_path):
+    root = make_target_root(tmp_path)
+    mod, _, _ = load_bootloader(_efi_gs(root, "/dev/sda"))
+    calls = []
+
+    def fake_run(argv):
+        calls.append(list(argv))
+        if argv[:3] == ["mount", "-o", "remount,rw"]:
+            return 1, "", "mount: /boot/efi: cannot remount read-write, is write-protected.\n"
+        return 0, "", ""
+
+    result = mod.run(run_target=fake_run, live_disks=set())
+    assert result is not None
+    title, details = result
+    assert title == "EFI system partition is read-only"
+    assert "could not be remounted read-write" in details
+    assert "write-protected" in details
+    assert not any(call[0] == "grub-install" for call in calls)
 
 
 def test_uefi_nvram_failure_retries_removable_and_installs_shim_fallback(tmp_path):

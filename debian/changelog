@@ -1,5 +1,7 @@
 calamares-settings-raye (4.0.1) resolute; urgency=medium
 
+  * Check that the EFI system partition can be remounted read-write before
+    installing GRUB, and explain the failure if it stays read-only.
   * Setup changes nothing on the disk before the USB stick is checked to the
     end. A damaged stick is refused, also when it is slow.
   * A Windows encrypted with BitLocker is said in large, and the question

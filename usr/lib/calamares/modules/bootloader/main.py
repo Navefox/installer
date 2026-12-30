@@ -356,6 +356,21 @@ def install_uefi_grub(root, efi_directory, bootloader_id, grub_install_cmd, run_
     esp_host = pathlib.Path(root) / efi_directory.lstrip("/")
     esp_host.mkdir(parents=True, exist_ok=True)
 
+    # Calamares can leave the EFI System Partition mounted read-only (for
+    # example after a filesystem warning). grub-install's NVRAM fallback also
+    # writes to the ESP, so retrying it cannot fix a read-only mount.
+    remount_cmd = ["mount", "-o", "remount,rw", efi_directory]
+    remount_rc, remount_out, remount_err = run_target(remount_cmd)
+    if remount_rc != 0:
+        remount_tail = _log_failure(remount_cmd, remount_rc, remount_out, remount_err)
+        raise BootloaderError(
+            "EFI system partition is read-only",
+            f"The EFI system partition at {efi_directory} could not be remounted read-write. "
+            "Setup stopped before writing bootloader files. Check the partition for "
+            "filesystem or hardware errors, then try again.\n\n"
+            f"Command: {format_cmd(remount_cmd)} (exit code {remount_rc})\n{remount_tail}",
+        )
+
     primary_cmd = [
         grub_install_cmd,
         f"--target={efi_target}",
