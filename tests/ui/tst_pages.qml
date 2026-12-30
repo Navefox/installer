@@ -763,7 +763,7 @@ Item {
         function test_the_languages_keep_their_place_on_a_small_screen_data() {
             const rows = []
             for (const lang of S.languages.map(l => l.code || l))
-                for (const found of [["bitlocker"], ["bitlocker", "hibernated"]])
+                for (const found of [["bitlocker"], ["bitlocker", "hibernated"], ["efi-check", "hibernated"]])
                     rows.push({ tag: lang + " " + found.join("+"), lang: lang, found: found })
             return rows
         }

@@ -43,7 +43,7 @@ NTFS_DISK = "/dev/sda1 vfat ebd0a0a2-b9e5-4433-87c0-68b6b72699c7\n/dev/sda3 ntfs
 ESP = "c12a7328-f81f-11d2-ba4b-00a0c93ec93b"
 
 
-def run(tmp_path, table, probe=0, uid="0", esp_holds=None, no_probe=False, dmsetup=0):
+def run(tmp_path, table, probe=0, uid="0", esp_holds=None, no_probe=False, dmsetup=0, after_writing="rw"):
     """raye-preflight with its tools stubbed. Returns its lines."""
     stub = tmp_path / "stub"
     stub.mkdir(exist_ok=True)
@@ -59,7 +59,8 @@ def run(tmp_path, table, probe=0, uid="0", esp_holds=None, no_probe=False, dmset
         write("ntfs-3g.probe", f"exit {probe}\n")
     # the probe looks at a copy in memory: dmsetup makes it, nothing is there
     log = tmp_path / "calls"
-    write("findmnt", "exit 1\n")
+    write("findmnt", f'case "$*" in *OPTIONS*) echo {after_writing},relatime ;; *) exit 1 ;; esac\n')
+    write("sync", "exit 0\n")
     write("losetup", 'case $* in *--find*) echo /dev/loop9 ;; esac\n')
     write("blockdev", "echo 4096\n")
     write("modprobe", "exit 0\n")
@@ -164,6 +165,19 @@ def test_an_esp_of_our_own_family_only_is_left_alone(tmp_path):
     code, lines = run(tmp_path, f"/dev/sda1 vfat {ESP}\n", no_probe=True,
                       esp_holds="Microsoft")
     assert lines == [], lines
+
+
+def test_an_efi_partition_that_turns_read_only_when_written_is_named(tmp_path):
+    """It mounts like a whole one. grub-install found out, as the last step."""
+    table = f"/dev/sda1 vfat {ESP}\n"
+    assert run(tmp_path, table, esp_holds="Microsoft", after_writing="ro")[1] == ["efi-check /dev/sda1"]
+    assert run(tmp_path, table, esp_holds="Microsoft", after_writing="rw")[1] == []
+    calls = (tmp_path / "calls").read_text()
+    assert "snapshot /dev/sda1" in calls, "written on the PC's disk, not on a copy"
+
+
+def test_an_efi_partition_nobody_could_try_is_not_called_damaged(tmp_path):
+    assert run(tmp_path, f"/dev/sda1 vfat {ESP}\n", esp_holds="Microsoft", after_writing="ro", dmsetup=1)[1] == []
 
 
 def test_a_vfat_partition_that_is_not_an_esp_is_not_opened(tmp_path):

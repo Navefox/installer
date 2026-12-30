@@ -501,6 +501,22 @@ def test_a_whole_disk_locked_without_partitions_counts():
     assert shown["bitlocker"] is True and shown["windowsLocked"] is False and shown["empty"] is False
 
 
+def test_beside_a_damaged_efi_partition_raye_makes_its_own():
+    """The install stopped at its very end: "Read-only file system" (2026-12-29)."""
+    d = disk(windows())
+    win = d["parts"][2]
+    whole = core.need_on(d, "efi")
+    d["parts"][0]["findings"] = ["efi-check"]
+    assert core.need_on(d, "efi") == whole + core.ESP_SIZE
+    shrink = option(core.options_for(d, "efi")[0], "shrink")[0]
+    for wanted in (answer("shrink", partition=win["node"], keep=shrink["keepMax"]),
+                   answer("replace", partition=win["node"])):
+        plan = core.plan(d, "efi", wanted, False, [d])
+        assert plan["reuse_esp"] is None
+        assert [p["role"] for p in plan["add"]][0] == "esp"
+        assert d["parts"][0]["node"] not in str(plan), "the damaged one is left alone"
+
+
 def test_an_unfinished_raye_is_replaced_not_made_smaller():
     d = disk([part(1, 2048, 120, fstype="btrfs", label="raye", shrink_minimum=GIB, findings=["unfinished"])])
     options, refused = core.options_for(d)

@@ -149,10 +149,11 @@ def esp_to_share(disk):
 
     One where another system of Raye's family keeps EFI/ubuntu is never
     shared: Raye would write over how that system starts. Raye gets an EFI
-    partition of its own in the new room instead.
+    partition of its own in the new room instead. The same for a damaged one,
+    which can't take Raye's files: mending it could cost Windows its own.
     """
     esp = usable_esp(disk)
-    if esp is None or "shared-efi" in esp.get("findings", []):
+    if esp is None or {"shared-efi", "efi-check"} & set(esp.get("findings", [])):
         return None
     return esp
 
@@ -199,7 +200,7 @@ def owned_esp(disk, part, disks=None):
     esp = next((p for p in disk["parts"] if fstab_names(spec, p)), None)
     if esp is None or esp["type"].upper() != ESP_TYPE or esp.get("mounted"):
         return None
-    if esp["sectors"] * disk["sector"] < ESP_MINIMUM:
+    if esp["sectors"] * disk["sector"] < ESP_MINIMUM or "efi-check" in esp.get("findings", []):
         return None
     disks = disks or [disk]
     if any(hides_a_system(d) for d in disks):

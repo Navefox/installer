@@ -90,6 +90,7 @@ var words = {
         bitlocker: "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again. Already turned it off? Windows may still be decrypting. Wait until it says it has finished.",
         hibernated: "Windows isn't fully shut down, so Raye can't make room next to it. Start Windows, then hold Shift while you select Shut down in Start, and start from the USB stick again.",
         ntfsDirty: "Windows wasn't shut down properly, so Raye can't make room next to it. Start Windows, then shut it down from the Start menu -- not Sleep, not Restart -- and come back.",
+        efiCheck: "The small partition this PC starts from (EFI) is damaged. Raye leaves it as it is and makes one of its own. If Windows has trouble starting, this is why.",
         ntfsCheck: "Windows wants to check this disk first. Start Windows and let it finish. If no check starts, right-click the disk in File Explorer, open Properties, then Tools, and select Check. Then hold Shift while you select Shut down, and start from the USB stick again.",
         ntfsBusy: "Something else is holding this Windows volume -- another system that is still running, or a RAID set the firmware set up. Raye can't make room next to it.",
         ntfsUnknown: "Raye couldn't make sense of the Windows volume on this disk, so it won't try to resize it. Erase the disk or pick another one.",
@@ -486,6 +487,7 @@ var words = {
         bitlocker: "Windows est chiffré (BitLocker), Raye ne peut donc pas faire de place à côté. Dans Windows, cherchez BitLocker dans le menu Démarrer, désactivez-le et attendez la fin. Maintenez ensuite Maj en choisissant Arrêter, puis redémarrez depuis la clé USB. Déjà désactivé\u00a0? Windows est peut-être encore en train de déchiffrer. Attendez qu'il indique que c'est terminé.",
         hibernated: "Windows n'est pas complètement éteint, Raye ne peut donc pas faire de place à côté. Démarrez Windows, maintenez Maj en choisissant Arrêter dans le menu Démarrer, puis redémarrez depuis la clé USB.",
         ntfsDirty: "Windows n'a pas été arrêté correctement, Raye ne peut donc pas faire de place à côté. Démarrez Windows, puis arrêtez-le depuis le menu Démarrer\u00a0: ni Veille, ni Redémarrer. Revenez ensuite ici.",
+        efiCheck: "La petite partition de démarrage de ce PC (EFI) est endommagée. Raye la laisse telle quelle et crée la sienne. Si Windows a du mal à démarrer, c'est pour cette raison.",
         ntfsCheck: "Windows veut d'abord vérifier ce disque. Démarrez Windows et laissez-le finir. Si aucune vérification ne démarre, faites un clic droit sur le disque dans l'Explorateur de fichiers, ouvrez Propriétés, puis Outils, et choisissez Vérifier. Maintenez ensuite Maj en choisissant Arrêter, puis redémarrez depuis la clé USB.",
         ntfsBusy: "Quelque chose retient ce volume Windows\u00a0: un autre système encore en marche, ou un ensemble RAID monté par le firmware. Raye ne peut pas faire de place à côté.",
         ntfsUnknown: "Raye n'a pas réussi à lire le volume Windows de ce disque, il n'essaiera donc pas de le redimensionner. Effacez le disque ou choisissez-en un autre.",
@@ -878,6 +880,7 @@ var words = {
         bitlocker: "Windows está cifrado (BitLocker), así que Raye no puede hacer espacio junto a él. En Windows, busca BitLocker en Inicio, desactívalo y espera a que termine. Después mantén pulsada Mayús mientras eliges Apagar y vuelve a iniciar desde la memoria USB. ¿Ya lo desactivaste? Puede que Windows todavía esté descifrando. Espera hasta que diga que ha terminado.",
         hibernated: "Windows no está apagado del todo, así que Raye no puede hacer espacio junto a él. Inicia Windows, mantén pulsada Mayús mientras eliges Apagar en Inicio y vuelve a iniciar desde la memoria USB.",
         ntfsDirty: "Windows no se apagó correctamente, así que Raye no puede hacer espacio junto a él. Inicia Windows, apágalo desde el menú Inicio (no Suspender ni Reiniciar) y vuelve.",
+        efiCheck: "La pequeña partición desde la que se inicia este PC (EFI) está dañada. Raye la deja como está y crea la suya. Si a Windows le cuesta iniciarse, es por eso.",
         ntfsCheck: "Windows quiere revisar antes este disco. Inicia Windows y deja que termine. Si no empieza ninguna revisión, haz clic derecho en el disco en el Explorador de archivos, abre Propiedades, luego Herramientas, y elige Comprobar. Después mantén pulsada Mayús mientras eliges Apagar y vuelve a iniciar desde la memoria USB.",
         ntfsBusy: "Hay algo más usando este volumen de Windows: otro sistema que sigue en ejecución o un conjunto RAID configurado por el firmware. Raye no puede hacer espacio junto a él.",
         ntfsUnknown: "Raye no pudo interpretar el volumen de Windows de este disco, así que no intentará cambiar su tamaño. Borra el disco o elige otro.",
@@ -1258,6 +1261,7 @@ var words = {
         bitlocker: "Windows ist verschlüsselt (BitLocker), daher kann Raye daneben keinen Platz schaffen. Suchen Sie in Windows im Startmenü nach BitLocker, deaktivieren Sie es, und warten Sie, bis es fertig ist. Halten Sie dann die Umschalttaste gedrückt, während Sie Herunterfahren wählen, und starten Sie wieder vom USB-Stick. Schon deaktiviert? Vielleicht entschlüsselt Windows noch. Warten Sie, bis es meldet, dass es fertig ist.",
         hibernated: "Windows ist nicht vollständig heruntergefahren, daher kann Raye daneben keinen Platz schaffen. Starten Sie Windows, halten Sie die Umschalttaste gedrückt, während Sie im Startmenü Herunterfahren wählen, und starten Sie wieder vom USB-Stick.",
         ntfsDirty: "Windows wurde nicht ordnungsgemäß heruntergefahren, daher kann Raye daneben keinen Platz schaffen. Starten Sie Windows, fahren Sie es über das Startmenü herunter (nicht Energie sparen, nicht Neu starten), und kehren Sie dann zurück.",
+        efiCheck: "Die kleine Partition, von der dieser PC startet (EFI), ist beschädigt. Raye lässt sie, wie sie ist, und legt eine eigene an. Wenn Windows Probleme beim Starten hat, liegt es daran.",
         ntfsCheck: "Windows möchte diesen Datenträger zuerst prüfen. Starten Sie Windows, und lassen Sie es fertig werden. Beginnt keine Prüfung, klicken Sie im Datei-Explorer mit der rechten Maustaste auf den Datenträger, öffnen Sie Eigenschaften, dann Tools, und wählen Sie Prüfen. Halten Sie dann die Umschalttaste gedrückt, während Sie Herunterfahren wählen, und starten Sie wieder vom USB-Stick.",
         ntfsBusy: "Etwas anderes belegt dieses Windows-Volume: ein anderes System, das noch läuft, oder ein von der Firmware eingerichtetes RAID. Raye kann daneben keinen Platz schaffen.",
         ntfsUnknown: "Raye konnte das Windows-Volume auf diesem Datenträger nicht auswerten und versucht daher nicht, seine Größe zu ändern. Löschen Sie den Datenträger, oder wählen Sie einen anderen aus.",
@@ -1638,6 +1642,7 @@ var words = {
         bitlocker: "O Windows está criptografado (BitLocker), então o Raye não pode abrir espaço ao lado dele. No Windows, procure BitLocker no menu Iniciar, desative-o e espere terminar. Depois segure Shift enquanto escolhe Desligar e inicie pelo pen drive de novo. Já desativou? Talvez o Windows ainda esteja descriptografando. Espere até ele dizer que terminou.",
         hibernated: "O Windows não está totalmente desligado, então o Raye não pode abrir espaço ao lado dele. Inicie o Windows, segure Shift enquanto escolhe Desligar no menu Iniciar e inicie pelo pen drive de novo.",
         ntfsDirty: "O Windows não foi desligado corretamente, então o Raye não pode abrir espaço ao lado dele. Inicie o Windows, desligue-o pelo menu Iniciar (não Suspender nem Reiniciar) e volte.",
+        efiCheck: "A pequena partição que inicia este PC (EFI) está danificada. O Raye a deixa como está e cria a sua própria. Se o Windows tiver problemas para iniciar, é por isso.",
         ntfsCheck: "O Windows quer verificar este disco antes. Inicie o Windows e deixe terminar. Se nenhuma verificação começar, clique com o botão direito no disco no Explorador de Arquivos, abra Propriedades, depois Ferramentas, e escolha Verificar. Depois segure Shift enquanto escolhe Desligar e inicie pelo pen drive de novo.",
         ntfsBusy: "Outra coisa está usando este volume do Windows: outro sistema ainda em execução ou um conjunto RAID configurado pelo firmware. O Raye não pode abrir espaço ao lado dele.",
         ntfsUnknown: "O Raye não conseguiu interpretar o volume do Windows neste disco, então não tentará redimensioná-lo. Apague o disco ou escolha outro.",
@@ -2018,6 +2023,7 @@ var words = {
         bitlocker: "Windows è crittografato (BitLocker), quindi Raye non può creare spazio accanto. In Windows cerca BitLocker nel menu Start, disattivalo e attendi che finisca. Poi tieni premuto Maiusc mentre scegli Arresta il sistema e riavvia dalla chiavetta USB. L'hai già disattivato? Forse Windows sta ancora decrittografando. Attendi finché non dice di aver finito.",
         hibernated: "Windows non è completamente arrestato, quindi Raye non può creare spazio accanto. Avvia Windows, tieni premuto Maiusc mentre scegli Arresta il sistema nel menu Start e riavvia dalla chiavetta USB.",
         ntfsDirty: "Windows non è stato arrestato correttamente, quindi Raye non può creare spazio accanto. Avvia Windows, arrestalo dal menu Start (non Sospendi né Riavvia) e torna qui.",
+        efiCheck: "La piccola partizione da cui si avvia questo PC (EFI) è danneggiata. Raye la lascia com'è e ne crea una propria. Se Windows ha problemi ad avviarsi, il motivo è questo.",
         ntfsCheck: "Windows vuole prima controllare questo disco. Avvia Windows e lascialo finire. Se non parte alcun controllo, fai clic con il pulsante destro sul disco in Esplora file, apri Proprietà, poi Strumenti, e scegli Controlla. Poi tieni premuto Maiusc mentre scegli Arresta il sistema e riavvia dalla chiavetta USB.",
         ntfsBusy: "Qualcos'altro sta usando questo volume di Windows: un altro sistema ancora in esecuzione o un RAID configurato dal firmware. Raye non può creare spazio accanto.",
         ntfsUnknown: "Raye non è riuscito a interpretare il volume di Windows su questo disco, quindi non proverà a ridimensionarlo. Cancella il disco o scegline un altro.",
@@ -2398,6 +2404,7 @@ var words = {
         bitlocker: "Windows зашифровано (BitLocker), тому Raye не може звільнити місце поруч. У Windows знайдіть BitLocker у меню «Пуск», вимкніть його й дочекайтеся завершення. Потім, утримуючи Shift, виберіть «Завершити роботу» і знову запустіть ПК з USB-накопичувача. Уже вимкнули? Можливо, Windows ще розшифровує диск. Зачекайте, доки система повідомить про завершення.",
         hibernated: "Windows не вимкнено повністю, тому Raye не може звільнити місце поруч. Запустіть Windows, а потім, утримуючи Shift, виберіть «Завершити роботу» в меню «Пуск» і знову запустіть ПК з USB-накопичувача.",
         ntfsDirty: "Роботу Windows було завершено некоректно, тому Raye не може звільнити місце поруч. Запустіть Windows, вимкніть її через меню «Пуск» — не «Сон» і не «Перезавантаження» — і поверніться сюди.",
+        efiCheck: "Малий розділ, з якого запускається цей ПК (EFI), пошкоджено. Raye залишає його як є і створює власний. Якщо Windows погано запускається, причина в цьому.",
         ntfsCheck: "Windows хоче спершу перевірити цей диск. Запустіть Windows і дайте перевірці завершитися. Якщо перевірка не почнеться, клацніть диск правою кнопкою в Провіднику, відкрийте «Властивості», потім «Знаряддя» і виберіть «Перевірити». Потім, утримуючи Shift, виберіть «Завершити роботу» і знову запустіть ПК з USB-накопичувача.",
         ntfsBusy: "Цей том Windows зайнятий чимось іншим — іншою запущеною системою або масивом RAID, налаштованим у прошивці. Raye не може звільнити місце поруч із ним.",
         ntfsUnknown: "Raye не зміг розпізнати том Windows на цьому диску, тому не намагатиметься змінити його розмір. Очистіть диск або виберіть інший.",
@@ -2779,6 +2786,7 @@ var words = {
         bitlocker: "Windows зашифрована (BitLocker), поэтому Raye не может освободить место рядом с ней. В Windows найдите BitLocker в меню «Пуск», отключите его и дождитесь завершения. Затем, удерживая Shift, выберите «Завершение работы» и снова запустите ПК с USB-накопителя. Уже отключили? Возможно, Windows ещё расшифровывает диск. Дождитесь сообщения, что всё готово.",
         hibernated: "Windows не завершила работу полностью, поэтому Raye не может освободить место рядом с ней. Запустите Windows, удерживая Shift, выберите «Завершение работы» в меню «Пуск» и снова запустите ПК с USB-накопителя.",
         ntfsDirty: "Работа Windows была завершена неправильно, поэтому Raye не может освободить место рядом с ней. Запустите Windows, затем завершите работу через меню «Пуск» (не «Сон» и не «Перезагрузка») и вернитесь.",
+        efiCheck: "Небольшой раздел, с которого запускается этот ПК (EFI), повреждён. Raye оставляет его как есть и создаёт свой. Если Windows плохо запускается, причина в этом.",
         ntfsCheck: "Сначала Windows нужно проверить этот диск. Запустите Windows и дождитесь окончания проверки. Если проверка не начнётся, щёлкните диск правой кнопкой в Проводнике, откройте «Свойства», затем «Сервис» и выберите «Проверить». Затем, удерживая Shift, выберите «Завершение работы» и снова запустите ПК с USB-накопителя.",
         ntfsBusy: "Этот том Windows занят: его использует другая работающая система или RAID-массив, настроенный в прошивке. Raye не может освободить место рядом с ним.",
         ntfsUnknown: "Raye не смогла разобраться в томе Windows на этом диске и не будет пытаться изменить его размер. Очистите диск или выберите другой.",
@@ -3161,6 +3169,7 @@ var words = {
         bitlocker: "A Windows titkosítva van (BitLocker), ezért a Raye nem tud helyet csinálni mellette. A Windowsban keressen rá a BitLockerre a Start menüben, kapcsolja ki, és várja meg, amíg befejeződik. Ezután a Shift lenyomva tartása mellett válassza a Leállítás lehetőséget, majd indítsa a gépet újra az USB-kulcsról. Már kikapcsolta? Lehet, hogy a Windows még a visszafejtést végzi. Várja meg, amíg jelzi, hogy befejeződött.",
         hibernated: "A Windows nincs teljesen leállítva, ezért a Raye nem tud helyet csinálni mellette. Indítsa el a Windowst, a Shift lenyomva tartása mellett válassza a Start menü Leállítás parancsát, majd indítsa a gépet újra az USB-kulcsról.",
         ntfsDirty: "A Windows nem lett szabályosan leállítva, ezért a Raye nem tud helyet csinálni mellette. Indítsa el a Windowst, majd állítsa le a Start menüből -- ne Alvó állapotot és ne Újraindítást válasszon --, és jöjjön vissza.",
+        efiCheck: "A kis partíció, amelyről ez a gép indul (EFI), sérült. A Raye úgy hagyja, ahogy van, és sajátot készít. Ha a Windows nehezen indul, ez az oka.",
         ntfsCheck: "A Windows előbb ellenőrizni szeretné ezt a lemezt. Indítsa el a Windowst, és hagyja befejezni. Ha nem indul ellenőrzés, kattintson a jobb gombbal a lemezre a Fájlkezelőben, nyissa meg a Tulajdonságok, majd az Eszközök lapot, és válassza az Ellenőrzés gombot. Ezután a Shift lenyomva tartása mellett válassza a Leállítás lehetőséget, majd indítsa a gépet újra az USB-kulcsról.",
         ntfsBusy: "Valami más használja ezt a Windows-kötetet -- egy másik, még futó rendszer vagy a firmware által beállított RAID-tömb. A Raye nem tud helyet csinálni mellette.",
         ntfsUnknown: "A Raye nem tudta értelmezni a lemezen lévő Windows-kötetet, ezért nem próbálja átméretezni. Törölje a lemezt, vagy válasszon másikat.",
@@ -3555,7 +3564,7 @@ function cpuNotice(verdict) {
 }
 
 // What raye-preflight can print, in the order the card shows them.
-var diskFindings = ["bitlocker", "hibernated", "ntfs-dirty", "ntfs-check",
+var diskFindings = ["efi-check", "bitlocker", "hibernated", "ntfs-dirty", "ntfs-check",
                     "ntfs-busy", "ntfs-unknown", "shared-efi", "linux-hibernated",
                     "raye-files", "unfinished"]
 
@@ -3592,7 +3601,7 @@ function beforeKey(found) {
 }
 // what stands in the way next to another system, not on an erased disk
 function eraseStillFine(found) {
-    return warnings(found).some(function(f) { return f !== "raye-files" && f !== "unfinished" })
+    return warnings(found).some(function(f) { return f !== "raye-files" && f !== "unfinished" && f !== "efi-check" })
 }
 
 // What to tell the person when an install failed. The step that stopped

@@ -8,6 +8,8 @@
 #   ntfs-check <device>    the volume is inconsistent and wants chkdsk
 #   ntfs-busy <device>     something else holds it, or it is a FakeRAID set
 #   ntfs-unknown <device>  we did not understand this volume
+#   efi-check <device>     the EFI partition is damaged: it turns read-only as soon
+#                          as something is written there
 #   shared-efi <device>    another system of the same family owns EFI/ubuntu
 #   linux-hibernated <device>  a swap holding a Linux hibernation image: the
 #                          system it belongs to must not have its disk touched
@@ -70,13 +72,45 @@ ntfs_finding() {
 ntfs_probe() {
     command -v ntfs-3g.probe >/dev/null || return 127
     findmnt --noheadings --source "$1" >/dev/null && return 16
+    on_a_copy "$1" ntfs-3g.probe --readwrite
+}
+
+# Can Raye's boot files go there? A damaged FAT mounts like a whole one, and the
+# kernel makes it read-only at the first write: the install stopped at its very
+# end. fsck.fat calls harmless things errors too, so this does the writing.
+BROKEN=40
+esp_write() {
+    look=$(mktemp -d /run/raye-esp-look.XXXXXX)
+    if mount -t vfat -o rw "$1" "$look"; then
+        code=0
+        mkdir -p "$look/EFI/ubuntu" "$look/EFI/BOOT"
+        for folder in ubuntu BOOT; do
+            head -c 3000000 /dev/zero > "$look/EFI/$folder/raye-look.tmp"
+        done
+        sync -f "$look"
+        case ",$(findmnt --noheadings --output OPTIONS --mountpoint "$look")," in
+            *,ro,*) code=$BROKEN ;;
+        esac
+        umount "$look" || { sleep 1; umount "$look" || umount -l "$look"; }
+    else
+        code=$BROKEN
+    fi
+    rmdir "$look"
+    return "$code"
+}
+
+# on_a_copy <device> <command...>: the command gets a copy that can be written,
+# what it writes stays in memory. 18 when there was no copy to give.
+on_a_copy() {
     code=18
+    origin=$1
+    shift
     if truncate -s 64M "/run/raye-look.$$" && loop=$(losetup --find --show "/run/raye-look.$$"); then
         modprobe dm-snapshot
-        size=$(blockdev --getsz "$1")
+        size=$(blockdev --getsz "$origin")
         # no udev: dmsetup makes the name itself and takes it away again
-        if DM_DISABLE_UDEV=1 dmsetup create "raye-look-$$" --table "0 $size snapshot $1 $loop N 8"; then
-            ntfs-3g.probe --readwrite "/dev/mapper/raye-look-$$"
+        if DM_DISABLE_UDEV=1 dmsetup create "raye-look-$$" --table "0 $size snapshot $origin $loop N 8"; then
+            "$@" "/dev/mapper/raye-look-$$"
             code=$?
             DM_DISABLE_UDEV=1 dmsetup remove --retry "raye-look-$$"
         fi
@@ -110,6 +144,8 @@ lsblk -rnpo PATH,FSTYPE,PARTTYPE | while read -r dev fstype parttype; do
                     umount "$mnt" || { sleep 1; umount "$mnt" || umount -l "$mnt"; }
                 fi
                 rmdir "$mnt"
+                on_a_copy "$dev" esp_write >/dev/null 2>&1
+                [ "$?" = "$BROKEN" ] && echo "efi-check $dev"
             fi
             ;;
     esac
