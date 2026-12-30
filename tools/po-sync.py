@@ -133,7 +133,9 @@ def import_():
                     continue
                 body = text[span[0]:span[1]]
                 for key, value in wanted.items():
-                    line = re.compile(rf'^(\s+){re.escape(key)}: "(?:[^"\\]|\\.)*"(,?)$', re.M)
+                    # a long text may go on over the next lines: + "..."
+                    line = re.compile(rf'^(\s+){re.escape(key)}: "(?:[^"\\]|\\.)*"'
+                                      r'(?:\s*\n\s*\+ "(?:[^"\\]|\\.)*")*(,?)$', re.M)
                     if line.search(body):
                         body = line.sub(lambda m: f"{m.group(1)}{key}: {quote(value)}{m.group(2)}", body, count=1)
                     else:
