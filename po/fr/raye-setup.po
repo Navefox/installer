@@ -332,7 +332,7 @@ msgstr "Ce PC ne peut pas faire fonctionner Raye"
 #. lowMemory
 msgctxt "words:lowMemory"
 msgid "This PC has less than 2 GB of memory. Raye installs and runs in light mode, but apps open slowly. 2 GB or more is better."
-msgstr "Ce PC dispose de moins de 2 Go de mémoire vive.. Raye s'installe et fonctionne en mode léger, mais les applications s'ouvrent lentement. 2 Go ou plus, c'est mieux."
+msgstr "Ce PC dispose de moins de 2 Go de mémoire vive. Raye s'installe et fonctionne en mode léger, mais les applications s'ouvrent lentement. 2 Go ou plus, c'est mieux."
 
 #. notReadyLine
 msgctxt "words:notReadyLine"
@@ -1817,7 +1817,7 @@ msgstr "Impossible d'enregistrer le journal. Essayez avec une autre clé USB."
 #. failedFilesWait
 msgctxt "words:failedFilesWait"
 msgid "Your files are safe on the partition named raye_files of this disk. Don't erase this disk before you have copied them somewhere else."
-msgstr "Vos fichiers sont conservés sur la partition `raye_files` de ce disque. N'effacez pas ce disque avant d'avoir copié vos fichiers ailleurs."
+msgstr "Vos fichiers sont conservés sur la partition raye_files de ce disque. N'effacez pas ce disque avant d'avoir copié vos fichiers ailleurs."
 
 #. readyBadStick
 msgctxt "words:readyBadStick"
