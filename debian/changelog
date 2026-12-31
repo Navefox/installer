@@ -1,3 +1,12 @@
+calamares-settings-raye (4.0.3) resolute; urgency=medium
+
+  * The French texts of Setup and of the first start are clearer.
+    Thanks to Naplon_.
+  * Setup notices when a Net Install stick is taken out during the install,
+    as it does with the full image.
+
+ -- techoraye <techoraye@users.noreply.github.com>  Thu, 31 Dec 2026 18:01:02 +0000
+
 calamares-settings-raye (4.0.2) resolute; urgency=medium
 
   * Raye 4.0. The same as 4.0.2~dev1, with its final number.
