@@ -686,7 +686,7 @@ var words = {
         hintHasPassword: "L'indice ne peut pas contenir votre mot de passe.",
 
         privacyTitle: "Choisissez les paramètres de confidentialité de votre appareil",
-        privacyText: "Raye n'envoie rien sur vous : aucune publicité, aucun suivi. Vous pourrez les changer quand vous voudrez dans Paramètres > Confidentialité et sécurité.",
+        privacyText: "Raye n'envoie rien sur vous : aucune publicité, aucun suivi. Vous pourrez changer ces choix quand vous voudrez dans Paramètres > Confidentialité et sécurité.",
         location: "Localisation",
         locationOn: "Les applications peuvent demander où vous êtes, pour la météo ou les cartes. Raye vous demande avant chacune.",
         locationOff: "Aucune application ne peut savoir où vous êtes.",
@@ -806,6 +806,7 @@ var words = {
         diskProbePartitions: "%1 partitions",
         diskProbeOnePartition: "1 partition",
         diskProbeEmpty: "Vide"
+
 
 
     },

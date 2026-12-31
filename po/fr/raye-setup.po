@@ -1337,7 +1337,7 @@ msgstr "Choisissez les paramètres de confidentialité de votre appareil"
 #. privacyText
 msgctxt "words:privacyText"
 msgid "Raye sends nothing about you: no ads, no tracking. You can change these at any time in Settings > Privacy & security."
-msgstr "Raye n'envoie rien sur vous : aucune publicité, aucun suivi. Vous pourrez les changer quand vous voudrez dans Paramètres > Confidentialité et sécurité."
+msgstr "Raye n'envoie rien sur vous : aucune publicité, aucun suivi. Vous pourrez changer ces choix quand vous voudrez dans Paramètres > Confidentialité et sécurité."
 
 #. location
 msgctxt "words:location"
