@@ -30,17 +30,16 @@ var words = {
     },
     fr: {
         heading: "Notez votre clé de récupération",
-        why: "Votre disque est chiffré. Si vous oubliez son mot de passe ou si vous "
-             + "déplacez le disque dans un autre PC, cette clé est le seul moyen de "
-             + "l'ouvrir. Gardez-la ailleurs que sur ce PC.",
+        why: "Votre disque est chiffré. Si vous oubliez son mot de passe ou le branchez sur un autre PC, cette clé sera le seul moyen de déverrouiller le disque. Conservez-la dans un endroit autre que ce PC.",
         copy: "Copier",
-        copied: "Copiée",
+        copied: "Copié",
         save: "Enregistrer une copie…",
-        savedBox: "J'ai noté ma clé de récupération",
+        savedBox: "J'ai enregistré ma clé de récupération",
         done: "Terminé",
         later: "Plus tard",
         copySaveError: "Impossible d’enregistrer une copie de la clé de récupération.",
         fileKind: "Fichier texte (*.txt)"
+
     },
     es: {
         heading: "Anota tu clave de recuperación",
@@ -165,12 +164,12 @@ var welcomeWords = {
     },
     fr: {
         sheetHeading: "Configurer ce PC",
-        sheetBody: "Tout ce qui est ici se trouve aussi dans les paramètres. Vous pouvez fermer cette page et le faire plus tard.",
+        sheetBody: "Tout ce qui est présenté ici est également disponible dans les paramètres. Vous pouvez fermer cette page et le faire plus tard.",
         lookHeading: "Style du bureau",
-        driversLine: "Par exemple pour votre carte graphique",
-        updatesLine: "Les corrections parues après votre copie de Raye",
-        appsLine: "Navigateurs, jeux, bureautique et musique",
-        accountLine: "Facultatif, pour retrouver vos réglages sur un autre PC",
+        driversLine: "Par exemple, pour votre carte graphique",
+        updatesLine: "Les correctifs publiés depuis votre version de Raye",
+        appsLine: "Navigateurs, jeux, logiciels de bureautique et lecteurs multimédias",
+        accountLine: "Facultatif, pour retrouver vos paramètres sur un autre PC",
         closeWelcome: "Fermer",
         welcomeHeading: "Bienvenue dans Raye",
         driversHeading: "Pilotes",
@@ -179,13 +178,14 @@ var welcomeWords = {
         accountHeading: "Compte Raye",
         lookEleven: "Barre des tâches centrée, coins arrondis",
         lookTen: "Vignettes carrées, Démarrer à gauche",
-        lookSeven: "Fenêtres à effet verre, bouton Démarrer rond",
+        lookSeven: "Fenêtres transparentes, bouton Démarrer rond",
         helpDiscord: "Rejoindre le serveur Discord de Raye",
-        helpHandbook: "Lire le manuel",
+        helpHandbook: "Consulter le guide",
         openSettings: "Ouvrir les paramètres",
         openStore: "Ouvrir la boutique",
         welcomeSaveError: "Impossible d’enregistrer votre progression. Réessayez.",
-        welcomeOpenError: "Impossible d’ouvrir cette destination."
+        welcomeOpenError: "Impossible d'ouvrir cet emplacement."
+
     },
     uk: {
         sheetHeading: "Налаштувати цей ПК",

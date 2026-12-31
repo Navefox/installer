@@ -32,7 +32,7 @@ msgstr "Comment voulez-vous vous connecter ?"
 #. signinText
 msgctxt "words:signinText"
 msgid "Your password always works, and changes to the system (sudo) still ask for it. A PIN is a quicker way to sign in and unlock this PC."
-msgstr "Votre mot de passe fonctionne toujours, et les modifications du système (sudo) nécessitent toujours votre mot de passe. Un PIN est une façon plus rapide de vous connecter et de déverrouiller ce PC."
+msgstr "Votre mot de passe fonctionne toujours, et les modifications du système (sudo) nécessitent toujours votre mot de passe. Un code PIN est une façon plus rapide de vous connecter et de déverrouiller ce PC."
 
 #. signinPassword
 msgctxt "words:signinPassword"
@@ -47,17 +47,17 @@ msgstr "Connectez-vous avec le mot de passe que vous venez de choisir."
 #. signinPin
 msgctxt "words:signinPin"
 msgid "PIN"
-msgstr "code PIN"
+msgstr "Code PIN"
 
 #. signinPinLine
 msgctxt "words:signinPinLine"
 msgid "Sign in and unlock with a short number. Your password still works."
-msgstr "Connectez-vous et déverrouillez avec un code numéro. Votre mot de passe fonctionne toujours."
+msgstr "Connectez-vous et déverrouillez avec un code court. Votre mot de passe fonctionne toujours."
 
 #. pin
 msgctxt "words:pin"
 msgid "PIN"
-msgstr "code PIN"
+msgstr "Code PIN"
 
 #. confirmPin
 msgctxt "words:confirmPin"
@@ -82,12 +82,12 @@ msgstr "Ce code PIN est trop facile à deviner. Évitez les chiffres répétés 
 #. pinsDiffer
 msgctxt "words:pinsDiffer"
 msgid "The two PINs don't match."
-msgstr "Les deux code PIN ne correspondent pas."
+msgstr "Les deux codes PIN ne correspondent pas."
 
 #. pinWallet
 msgctxt "words:pinWallet"
 msgid "Apps that keep passwords in KDE Wallet (Wi-Fi, browsers) ask for your password once after you sign in with a PIN."
-msgstr "Les applications qui stockent des mots de passe dans KDE Wallet (Wi-Fi, navigateurs) demandent votre mot de passe une fois après une connexion avec un PIN."
+msgstr "Les applications qui stockent des mots de passe dans KDE Wallet (Wi-Fi, navigateurs) demandent votre mot de passe une fois après une connexion avec un code PIN."
 
 #. questionsTitle
 msgctxt "words:questionsTitle"
@@ -132,7 +132,7 @@ msgstr "Dans quelle ville êtes-vous né ou née ?"
 #. question_teacher
 msgctxt "words:question_teacher"
 msgid "What was the name of your favorite teacher?"
-msgstr "Quel était le nom de votre professeur ou professeure préféré ?"
+msgstr "Quel était le nom de votre enseignant ou enseignante préféré ?"
 
 #. question_street
 msgctxt "words:question_street"
@@ -387,7 +387,7 @@ msgstr "Windows n'est pas complètement éteint, Raye ne peut donc pas faire de 
 #. ntfsDirty
 msgctxt "words:ntfsDirty"
 msgid "Windows wasn't shut down properly, so Raye can't make room next to it. Start Windows, then shut it down from the Start menu -- not Sleep, not Restart -- and come back."
-msgstr "Windows n'a pas été arrêté correctement, Raye ne peut donc pas faire de place à côté. Démarrez Windows, puis arrêtez-le depuis le menu Démarrer : pas en veille ni en redémarrant. Revenez ensuite ici."
+msgstr "Windows n'a pas été arrêté correctement, Raye ne peut donc pas faire de place à côté. Démarrez Windows, puis arrêtez-le depuis le menu Démarrer : ni Veille, ni Redémarrer. Revenez ensuite ici."
 
 #. efiCheck
 msgctxt "words:efiCheck"
@@ -1797,7 +1797,7 @@ msgstr "Le disque que vous avez sélectionné ne dispose pas de suffisamment d'e
 #. failedDiskBroken
 msgctxt "words:failedDiskBroken"
 msgid "The disk you picked stopped working while Raye was being written. If it is an external disk, check its cable. If it happens again, the disk may be failing: save what matters on it and try another one."
-msgstr "Le disque que vous avez sélectionné a cessé de fonctionner pendant l'écriture de Raye. S'il s'agit d'un disque externe, vérifiez son câble. Si le problème se reproduit, le disque est peut-être défectueux : sauvegardez les données importantes qu'il contient et essayez avec un autre disque."
+msgstr "Le disque que vous avez sélectionné a cessé de fonctionner pendant l'écriture de Raye. S'il s'agit d'un disque externe, vérifiez son câble. Si le problème se reproduit, le disque est peut-être défectueux : sauvegardez les données importantes qu'il contient et essayez avec un autre disque."
 
 #. failedMemory
 msgctxt "words:failedMemory"
@@ -1822,7 +1822,7 @@ msgstr "Le journal est enregistré sur votre clé USB (%1)."
 #. saveLogNone
 msgctxt "words:saveLogNone"
 msgid "Plug in another USB stick, then choose Save the log again. The stick Raye started from can't be written to."
-msgstr "Branchez une autre clé USB, puis sélectionnez à nouveau « Enregistrer le journal ». La clé USB utilisée pour démarrer Raye ne permet pas l'écriture."
+msgstr "Branchez une autre clé USB, puis sélectionnez à nouveau « Enregistrer le journal ». La clé USB utilisée pour démarrer Raye ne permet pas l'écriture."
 
 #. saveLogFailed
 msgctxt "words:saveLogFailed"

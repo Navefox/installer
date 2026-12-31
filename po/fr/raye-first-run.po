@@ -158,7 +158,7 @@ msgstr "Ouvrir les paramètres"
 #. openStore
 msgctxt "welcomeWords:openStore"
 msgid "Open the Store"
-msgstr "Ouvrir le magasin d'applications"
+msgstr "Ouvrir la boutique"
 
 #. welcomeSaveError
 msgctxt "welcomeWords:welcomeSaveError"
