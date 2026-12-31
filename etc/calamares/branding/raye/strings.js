@@ -590,7 +590,7 @@ var words = {
         confirmCancel: "Annuler",
         confirmEraseTitle: "Effacer ce disque\u00a0?",
         confirmEraseText: "Tout ce qui se trouve sur %1 sera supprimé\u00a0: fichiers, applis, paramètres et tout autre système. Impossible de revenir en arrière.",
-        confirmEraseBitlocker: "Les fichiers de ce disque sont chiffrés avec BitLocker. Raye ne peut ni les lire ni les sauvegarder, et ils seront irrécupérables ensuite. Copiez d'abord ce dont vous avez besoin depuis Windows.",
+        confirmEraseBitlocker: "Des fichiers y sont chiffrés avec BitLocker. Raye ne peut ni les lire ni les sauvegarder, et ils seront irrécupérables ensuite. Copiez d'abord ce dont vous avez besoin depuis Windows.",
         confirmErase: "Effacer",
         confirmReplaceTitle: "Supprimer %1\u00a0?",
         confirmReplaceText: "Tout ce qui se trouve sur %1 (%2) sera supprimé, y compris ses fichiers. Le reste du disque ne change pas. Impossible de revenir en arrière.",
@@ -806,6 +806,7 @@ var words = {
         diskProbePartitions: "%1 partitions",
         diskProbeOnePartition: "1 partition",
         diskProbeEmpty: "Vide"
+
 
     },
     es: {

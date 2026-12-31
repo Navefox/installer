@@ -877,7 +877,7 @@ msgstr "Tout ce qui se trouve sur %1 sera supprimé : fichiers, applis, paramè
 #. confirmEraseBitlocker
 msgctxt "words:confirmEraseBitlocker"
 msgid "Files on it are encrypted with BitLocker. Raye can't read or save them, and they can't be recovered after this. Copy what you need in Windows first."
-msgstr "Les fichiers de ce disque sont chiffrés avec BitLocker. Raye ne peut ni les lire ni les sauvegarder, et ils seront irrécupérables ensuite. Copiez d'abord ce dont vous avez besoin depuis Windows."
+msgstr "Des fichiers y sont chiffrés avec BitLocker. Raye ne peut ni les lire ni les sauvegarder, et ils seront irrécupérables ensuite. Copiez d'abord ce dont vous avez besoin depuis Windows."
 
 #. confirmErase
 msgctxt "words:confirmErase"
