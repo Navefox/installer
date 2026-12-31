@@ -365,7 +365,7 @@ def test_the_mark_of_an_unfinished_copy_goes_with_the_last_step(tmp_path):
 
 
 # ------------------------------------------------------ the stick taken out
-def stick_watch(tmp_path, setup=True):
+def stick_watch(tmp_path, setup=True, source="/dev/sdb1"):
     """raye-stick-watch with a stick, a screen and a kernel of its own."""
     blocks, tools, trigger = tmp_path / "block", tmp_path / "tools", tmp_path / "sysrq"
     (blocks / "sdb1").mkdir(parents=True)
@@ -374,7 +374,7 @@ def stick_watch(tmp_path, setup=True):
     (tmp_path / "proc/8").mkdir()
     (tmp_path / "proc/8/comm").write_text("calamares\n" if setup else "bash\n")
     tools.mkdir()
-    (tools / "findmnt").write_text("#!/bin/sh\necho /dev/sdb1\n")
+    (tools / "findmnt").write_text(f"#!/bin/sh\necho {source}\n")
     (tools / "findmnt").chmod(0o755)
     trigger.touch()
     watch = subprocess.Popen(["bash", str(REPO / "usr/libexec/raye-stick-watch"), str(tmp_path)], env={
@@ -400,6 +400,14 @@ def test_a_stick_taken_out_is_said_and_the_restart_needs_no_program(tmp_path):
         assert trigger.read_text() == "b\n"
     finally:
         watch.kill()
+
+
+def test_a_stick_mounted_by_its_name_is_watched_too(tmp_path):
+    # Net Install mounts it as /dev/disk/by-label/RAYE_NETINSTALL
+    by_label = tmp_path / "RAYE_NETINSTALL"
+    by_label.symlink_to("/dev/sdb1")
+    watch, _ = stick_watch(tmp_path, source=by_label)
+    watch.kill()
 
 
 @pytest.mark.parametrize("gone", ["7", "8"])

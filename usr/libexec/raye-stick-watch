@@ -22,6 +22,8 @@ exec 9>"$dir/stick-lock"
 flock -n 9 || exit 0
 rm -f "$dir/stick" "$dir/stick-restart" "$dir/stick-page"
 source=$(findmnt -nro SOURCE /cdrom) || exit 0
+# Net Install mounts the stick by its name, a link to the device
+source=$(readlink -f "$source") || exit 0
 name=${source##*/}
 [ -e "$blocks/$name" ] || exit 0
 # a disc drive stays when its disc is taken out, and does not come loose
