@@ -12,7 +12,7 @@ msgstr ""
 #. accountFailed
 msgctxt "words:accountFailed"
 msgid "Signing in didn't work. Try again, or sign in later from Settings."
-msgstr "La connexion n'a pas fonctionné. Réessayez, ou connectez-vous plus tard depuis les Paramètres."
+msgstr "Échec de la connexion. Réessayez ou connectez-vous plus tard depuis les paramètres."
 
 #. accountSignedIn
 msgctxt "words:accountSignedIn"
@@ -32,7 +32,7 @@ msgstr "Comment voulez-vous vous connecter ?"
 #. signinText
 msgctxt "words:signinText"
 msgid "Your password always works, and changes to the system (sudo) still ask for it. A PIN is a quicker way to sign in and unlock this PC."
-msgstr "Votre mot de passe fonctionne toujours, et les changements au système (sudo) le demandent toujours. Un NIP est une façon plus rapide de vous connecter et de déverrouiller ce PC."
+msgstr "Votre mot de passe fonctionne toujours, et les modifications du système (sudo) nécessitent toujours votre mot de passe. Un PIN est une façon plus rapide de vous connecter et de déverrouiller ce PC."
 
 #. signinPassword
 msgctxt "words:signinPassword"
@@ -47,47 +47,47 @@ msgstr "Connectez-vous avec le mot de passe que vous venez de choisir."
 #. signinPin
 msgctxt "words:signinPin"
 msgid "PIN"
-msgstr "NIP"
+msgstr "code PIN"
 
 #. signinPinLine
 msgctxt "words:signinPinLine"
 msgid "Sign in and unlock with a short number. Your password still works."
-msgstr "Connectez-vous et déverrouillez avec un court numéro. Votre mot de passe fonctionne toujours."
+msgstr "Connectez-vous et déverrouillez avec un code numéro. Votre mot de passe fonctionne toujours."
 
 #. pin
 msgctxt "words:pin"
 msgid "PIN"
-msgstr "NIP"
+msgstr "code PIN"
 
 #. confirmPin
 msgctxt "words:confirmPin"
 msgid "Confirm the PIN"
-msgstr "Confirmez le NIP"
+msgstr "Confirmez le code PIN"
 
 #. pinLength
 msgctxt "words:pinLength"
 msgid "A PIN has 4 to 12 digits."
-msgstr "Un NIP a de 4 à 12 chiffres."
+msgstr "Un code PIN a de 4 à 12 chiffres."
 
 #. pinDigits
 msgctxt "words:pinDigits"
 msgid "A PIN has digits only."
-msgstr "Un NIP ne contient que des chiffres."
+msgstr "Un code PIN ne contient que des chiffres."
 
 #. pinSimple
 msgctxt "words:pinSimple"
 msgid "That PIN is too easy to guess. Avoid repeated or consecutive digits."
-msgstr "Ce NIP est trop facile à deviner. Évitez les chiffres répétés ou qui se suivent."
+msgstr "Ce code PIN est trop facile à deviner. Évitez les chiffres répétés ou qui se suivent."
 
 #. pinsDiffer
 msgctxt "words:pinsDiffer"
 msgid "The two PINs don't match."
-msgstr "Les deux NIP ne correspondent pas."
+msgstr "Les deux code PIN ne correspondent pas."
 
 #. pinWallet
 msgctxt "words:pinWallet"
 msgid "Apps that keep passwords in KDE Wallet (Wi-Fi, browsers) ask for your password once after you sign in with a PIN."
-msgstr "Les applications qui gardent des mots de passe dans KDE Wallet (Wi-Fi, navigateurs) demandent votre mot de passe une fois après une connexion avec un NIP."
+msgstr "Les applications qui stockent des mots de passe dans KDE Wallet (Wi-Fi, navigateurs) demandent votre mot de passe une fois après une connexion avec un PIN."
 
 #. questionsTitle
 msgctxt "words:questionsTitle"
@@ -97,7 +97,7 @@ msgstr "Créez vos questions de sécurité"
 #. questionsText
 msgctxt "words:questionsText"
 msgid "If you forget your PIN or password, answer these on the sign-in or lock screen to set a new one. Pick questions only you can answer."
-msgstr "Si vous oubliez votre NIP ou votre mot de passe, répondez-y sur l'écran de connexion ou de verrouillage pour en choisir un nouveau. Choisissez des questions auxquelles vous seul pouvez répondre."
+msgstr "Si vous oubliez votre code PIN ou votre mot de passe, répondez-y sur l'écran de connexion ou de verrouillage pour en choisir un nouveau. Choisissez des questions auxquelles vous seul pouvez répondre."
 
 #. questionLabel
 msgctxt "words:questionLabel"
@@ -117,7 +117,7 @@ msgstr "Choisissez trois questions différentes."
 #. questionsNote
 msgctxt "words:questionsNote"
 msgid "Answers ignore capitals, accents and punctuation. Raye keeps only a scrambled check of them, never the text."
-msgstr "Les réponses ne tiennent pas compte des majuscules, des accents ni de la ponctuation. Raye n'en garde qu'une vérification brouillée, jamais le texte."
+msgstr "Les réponses ne tiennent pas compte des majuscules, des accents ni de la ponctuation. Raye n'en garde qu'une empreinte cryptographique, jamais le texte."
 
 #. question_pet
 msgctxt "words:question_pet"
@@ -132,7 +132,7 @@ msgstr "Dans quelle ville êtes-vous né ou née ?"
 #. question_teacher
 msgctxt "words:question_teacher"
 msgid "What was the name of your favorite teacher?"
-msgstr "Quel était le nom de votre enseignant ou enseignante préféré ?"
+msgstr "Quel était le nom de votre professeur ou professeure préféré ?"
 
 #. question_street
 msgctxt "words:question_street"
@@ -332,7 +332,7 @@ msgstr "Ce PC ne peut pas faire fonctionner Raye"
 #. lowMemory
 msgctxt "words:lowMemory"
 msgid "This PC has less than 2 GB of memory. Raye installs and runs in light mode, but apps open slowly. 2 GB or more is better."
-msgstr "Ce PC a moins de 2 Go de mémoire. Raye s'installe et fonctionne en mode léger, mais les applications s'ouvrent lentement. 2 Go ou plus, c'est mieux."
+msgstr "Ce PC dispose de moins de 2 Go de mémoire vive.. Raye s'installe et fonctionne en mode léger, mais les applications s'ouvrent lentement. 2 Go ou plus, c'est mieux."
 
 #. notReadyLine
 msgctxt "words:notReadyLine"
@@ -347,7 +347,7 @@ msgstr "Le processeur de ce PC est plutôt ancien"
 #. cpuOldText
 msgctxt "words:cpuOldText"
 msgid "Raye Linux runs on it, but some apps and games need a newer processor and won't open."
-msgstr "Raye Linux fonctionne dessus, mais certaines applis et certains jeux demandent un processeur plus récent et ne s'ouvriront pas."
+msgstr "Raye Linux fonctionne dessus, mais certaines applications et certains jeux demandent un processeur plus récent et ne s'ouvriront pas."
 
 #. cpuTooOldTitle
 msgctxt "words:cpuTooOldTitle"
@@ -377,7 +377,7 @@ msgstr "Windows est chiffré (BitLocker)"
 #. bitlocker
 msgctxt "words:bitlocker"
 msgid "Windows is encrypted (BitLocker), so Raye can't make room next to it. In Windows, search for BitLocker in Start, turn it off and wait until it has finished. Then hold Shift while you select Shut down, and start from the USB stick again. Already turned it off? Windows may still be decrypting. Wait until it says it has finished."
-msgstr "Windows est chiffré (BitLocker), Raye ne peut donc pas faire de place à côté. Dans Windows, cherchez BitLocker dans le menu Démarrer, désactivez-le et attendez la fin. Maintenez ensuite Maj en choisissant Arrêter, puis redémarrez depuis la clé USB. Déjà désactivé ? Windows est peut-être encore en train de déchiffrer. Attendez qu'il indique que c'est terminé."
+msgstr "Windows est chiffré (BitLocker), Raye ne peut donc pas faire de place à côté. Dans Windows, recherchez BitLocker dans le menu Démarrer, désactivez-le et attendez la fin. Maintenez ensuite Maj en choisissant Arrêter, puis redémarrez depuis la clé USB. Déjà désactivé ? Windows est peut-être encore en train de déchiffrer. Attendez qu'il indique que c'est terminé."
 
 #. hibernated
 msgctxt "words:hibernated"
@@ -387,7 +387,7 @@ msgstr "Windows n'est pas complètement éteint, Raye ne peut donc pas faire de 
 #. ntfsDirty
 msgctxt "words:ntfsDirty"
 msgid "Windows wasn't shut down properly, so Raye can't make room next to it. Start Windows, then shut it down from the Start menu -- not Sleep, not Restart -- and come back."
-msgstr "Windows n'a pas été arrêté correctement, Raye ne peut donc pas faire de place à côté. Démarrez Windows, puis arrêtez-le depuis le menu Démarrer : ni Veille, ni Redémarrer. Revenez ensuite ici."
+msgstr "Windows n'a pas été arrêté correctement, Raye ne peut donc pas faire de place à côté. Démarrez Windows, puis arrêtez-le depuis le menu Démarrer : pas en veille ni en redémarrant. Revenez ensuite ici."
 
 #. ntfsCheck
 msgctxt "words:ntfsCheck"
@@ -397,7 +397,7 @@ msgstr "Windows veut d'abord vérifier ce disque. Démarrez Windows et laissez-l
 #. ntfsBusy
 msgctxt "words:ntfsBusy"
 msgid "Something else is holding this Windows volume -- another system that is still running, or a RAID set the firmware set up. Raye can't make room next to it."
-msgstr "Quelque chose retient ce volume Windows : un autre système encore en marche, ou un ensemble RAID monté par le firmware. Raye ne peut pas faire de place à côté."
+msgstr "Quelque chose retient ce volume Windows : un autre système encore en marche, ou une configuration RAID gérée par le micrologiciel. Raye ne peut pas faire de place à côté."
 
 #. ntfsUnknown
 msgctxt "words:ntfsUnknown"
@@ -412,7 +412,7 @@ msgstr "Un autre système Linux démarre depuis ce disque. Raye y crée sa propr
 #. linuxHibernated
 msgctxt "words:linuxHibernated"
 msgid "A Linux system on this disk is hibernated. Start it, shut it down normally, then come back."
-msgstr "Un système Linux de ce disque est en veille prolongée. Démarrez-le, éteignez-le normalement, puis revenez ici."
+msgstr "Un système Linux présent sur ce disque est en veille prolongée. Démarrez-le, éteignez-le normalement, puis revenez ici."
 
 #. linuxCheck
 msgctxt "words:linuxCheck"
@@ -422,7 +422,7 @@ msgstr "%1 n'a pas été arrêté correctement, Raye ne le redimensionne donc pa
 #. linuxUnknown
 msgctxt "words:linuxUnknown"
 msgid "Raye couldn't read %1 well enough to resize it safely."
-msgstr "Raye n'a pas pu lire %1 assez bien pour le redimensionner sans risque."
+msgstr "Raye n'a pas pu lire correctement %1 pour le redimensionner sans risque."
 
 #. btrfsMulti
 msgctxt "words:btrfsMulti"
@@ -514,7 +514,6 @@ msgctxt "words:keyboardSearch"
 msgid "Search for a layout"
 msgstr "Rechercher une disposition"
 
-# Machine translation (2026-12), please review.
 #. variant
 msgctxt "words:variant"
 msgid "Type"
@@ -688,7 +687,7 @@ msgstr "Autre disque"
 #. diskUnknownLine
 msgctxt "words:diskUnknownLine"
 msgid "Raye can't tell whether this is inside the PC."
-msgstr "Raye ne peut pas savoir s'il est dans le PC."
+msgstr "Raye ne peut pas savoir si ce disque est installé à l'intérieur du PC."
 
 #. diskUsbTitle
 msgctxt "words:diskUsbTitle"
@@ -698,12 +697,12 @@ msgstr "Branché sur ce PC"
 #. diskUsbLine
 msgctxt "words:diskUsbLine"
 msgid "If you install Raye on one of these, it only starts while it is plugged in."
-msgstr "Si vous installez Raye sur l'un d'eux, il ne démarre que quand il est branché."
+msgstr "Si vous installez Raye sur l'un d'eux, Raye ne démarrera que lorsque ce disque sera branché."
 
 #. diskStartStick
 msgctxt "words:diskStartStick"
 msgid "The USB stick you started from. You can't choose it."
-msgstr "La clé USB depuis laquelle vous avez démarré. Vous ne pouvez pas la choisir."
+msgstr "La clé USB à partir de laquelle vous avez démarré. Vous ne pouvez pas la choisir."
 
 #. diskStartDisk
 msgctxt "words:diskStartDisk"
@@ -798,7 +797,7 @@ msgstr "trop petit. Raye a besoin d'au moins 20 Go (40 Go recommandés)."
 #. diskBlockedInUse
 msgctxt "words:diskBlockedInUse"
 msgid "something on it is in use, so Raye won't touch it."
-msgstr "une partie est utilisée, Raye n'y touche donc pas."
+msgstr "certains éléments de ce disque sont actuellement utilisés, Raye n'y touche donc pas."
 
 #. diskBlockedUnreadable
 msgctxt "words:diskBlockedUnreadable"
@@ -808,7 +807,7 @@ msgstr "Raye n'a pas pu le lire, il n'y touche donc pas. Vérifiez le câble, ou
 #. diskBlockedReadOnly
 msgctxt "words:diskBlockedReadOnly"
 msgid "it only allows reading, so Raye can't be installed on it. Some drives lock themselves when they wear out."
-msgstr "il n'autorise que la lecture, Raye ne peut donc pas y être installé. Certains disques se verrouillent quand ils sont usés."
+msgstr "il n'autorise que la lecture, Raye ne peut donc pas y être installé. Certains disques se verrouillent lorsqu'ils arrivent en fin de vie."
 
 #. diskSize
 msgctxt "words:diskSize"
@@ -838,17 +837,17 @@ msgstr "Installer à côté de %1"
 #. diskShrinkLine
 msgctxt "words:diskShrinkLine"
 msgid "%1 and your files stay. Raye takes room from its volume."
-msgstr "%1 et vos fichiers restent. Raye prend de la place sur son volume."
+msgstr "%1 et vos fichiers sont conservés. Raye utilise une partie de son espace."
 
 #. diskShrinkNote
 msgctxt "words:diskShrinkNote"
 msgid "Windows may check its disk the first time it starts afterwards. Let it finish."
-msgstr "Windows peut vérifier son disque la première fois qu'il démarre ensuite. Laissez-le terminer."
+msgstr "Windows peut vérifier son disque lors de son prochain démarrage. Laissez-le terminer."
 
 #. diskShrinkNoteLinux
 msgctxt "words:diskShrinkNoteLinux"
 msgid "Raye checks the volume first and stops if anything looks wrong. Back up anything you can't lose before you go on."
-msgstr "Raye vérifie d'abord le volume et s'arrête si quelque chose cloche. Sauvegardez ce que vous ne voulez pas perdre avant de continuer."
+msgstr "Raye vérifie d'abord le volume et s'arrête si un problème est détecté. Sauvegardez ce que vous ne voulez pas perdre avant de continuer."
 
 #. diskReplacePartition
 msgctxt "words:diskReplacePartition"
@@ -873,7 +872,7 @@ msgstr "Tout ce qui se trouve sur %1 sera supprimé : fichiers, applis, paramè
 #. confirmEraseBitlocker
 msgctxt "words:confirmEraseBitlocker"
 msgid "Files on it are encrypted with BitLocker. Raye can't read or save them, and they can't be recovered after this. Copy what you need in Windows first."
-msgstr "Des fichiers y sont chiffrés avec BitLocker. Raye ne peut ni les lire ni les sauvegarder, et ils seront irrécupérables ensuite. Copiez d'abord ce dont vous avez besoin depuis Windows."
+msgstr "Les fichiers de ce disque sont chiffrés avec BitLocker. Raye ne peut ni les lire ni les sauvegarder, et ils seront irrécupérables ensuite. Copiez d'abord ce dont vous avez besoin depuis Windows."
 
 #. confirmErase
 msgctxt "words:confirmErase"
@@ -923,7 +922,7 @@ msgstr "Utiliser l'espace libre"
 #. diskFreeLine
 msgctxt "words:diskFreeLine"
 msgid "%1 not used by anything. Nothing else on the disk changes."
-msgstr "%1 inutilisés. Rien d'autre ne change sur le disque."
+msgstr "%1 d'espace libre. Rien d'autre ne change sur le disque."
 
 #. diskReplaceTitle
 msgctxt "words:diskReplaceTitle"
@@ -978,7 +977,7 @@ msgstr "Espace libre"
 #. diskWindowsFiles
 msgctxt "words:diskWindowsFiles"
 msgid "Bring my files from Windows after setup"
-msgstr "Ramener mes fichiers de Windows après l'installation"
+msgstr "Importer mes fichiers depuis Windows après l'installation"
 
 #. diskWindowsFilesLine
 msgctxt "words:diskWindowsFilesLine"
@@ -1060,7 +1059,6 @@ msgctxt "words:folderDesktop"
 msgid "Desktop"
 msgstr "Bureau"
 
-# Machine translation (2026-12), please review.
 #. folderDocuments
 msgctxt "words:folderDocuments"
 msgid "Documents"
@@ -1139,12 +1137,12 @@ msgstr "Votre Bureau, vos Documents, Téléchargements, Musique, Images et Vidé
 #. diskKeepRoom
 msgctxt "words:diskKeepRoom"
 msgid "Raye can't keep your files from %1 here: copying them safely takes %2 on this disk, and there's %3. Copy them to a USB drive first, or free up some space in it."
-msgstr "Raye ne peut pas garder vos fichiers de %1 ici : les copier sans risque demande %2 sur ce disque, et il y a %3. Copiez-les d'abord sur une clé USB, ou libérez-y de la place."
+msgstr "Raye ne peut pas garder vos fichiers de %1 ici : leur copie sécurisée nécessite %2 sur ce disque, et il y a %3. Copiez-les d'abord sur une clé USB, ou libérez-y de la place."
 
 #. diskKeepUnreadable
 msgctxt "words:diskKeepUnreadable"
 msgid "Some of your files on %1 can't be read, so Raye can't promise to keep them. Copy them to a USB drive first."
-msgstr "Certains de vos fichiers de %1 ne peuvent pas être lus : Raye ne peut pas promettre de les garder. Copiez-les d'abord sur une clé USB."
+msgstr "Certains de vos fichiers de %1 sont illisibles : Raye ne peut pas promettre de les garder. Copiez-les d'abord sur une clé USB."
 
 #. confirmKeepTitle
 msgctxt "words:confirmKeepTitle"
@@ -1166,7 +1164,6 @@ msgctxt "words:confirmKeepSafe"
 msgid "If a single file can't be copied, %1 isn't deleted."
 msgstr "Si un seul fichier ne peut pas être copié, %1 n'est pas supprimé."
 
-# Machine translation (2026-12), please review.
 #. confirmKeepFolder
 msgctxt "words:confirmKeepFolder"
 msgid "%1 (%2)"
@@ -1195,7 +1192,7 @@ msgstr "Vos fichiers de %1 sont dans vos dossiers."
 #. keepLeft
 msgctxt "words:keepLeft"
 msgid "Some of your files couldn't be copied. Nothing was lost: all of them are still on this PC, in the partition named raye_files."
-msgstr "Certains de vos fichiers n'ont pas pu être copiés. Rien n'est perdu : ils sont tous encore sur ce PC, dans la partition nommée raye_files."
+msgstr "Certains de vos fichiers n'ont pas pu être copiés. Aucun fichier n'a été perdu : ils sont tous encore sur ce PC, dans la partition nommée raye_files."
 
 #. keepNotMoved
 msgctxt "words:keepNotMoved"
@@ -1230,7 +1227,7 @@ msgstr "Lettres, chiffres et traits d'union, 63 caractères au plus. Pas d'espac
 #. deviceSkip
 msgctxt "words:deviceSkip"
 msgid "Leave it empty and Raye picks one from your name."
-msgstr "Laissez vide et Raye en choisira un d'après votre nom."
+msgstr "Laissez ce champ vide et Raye choisira un nom à partir du vôtre."
 
 #. accountTitle
 msgctxt "words:accountTitle"
@@ -1325,7 +1322,7 @@ msgstr "Choisissez les paramètres de confidentialité de votre appareil"
 #. privacyText
 msgctxt "words:privacyText"
 msgid "Raye sends nothing about you: no ads, no tracking. You can change these at any time in Settings > Privacy & security."
-msgstr "Raye n'envoie rien sur vous : ni publicité, ni pistage. Vous pourrez les changer quand vous voudrez dans Paramètres > Confidentialité et sécurité."
+msgstr "Raye n'envoie rien sur vous : aucune publicité, aucun suivi. Vous pourrez les changer quand vous voudrez dans Paramètres > Confidentialité et sécurité."
 
 #. location
 msgctxt "words:location"
@@ -1365,7 +1362,7 @@ msgstr "Historique d'activité"
 #. historyOn
 msgctxt "words:historyOn"
 msgid "Raye remembers the files and apps you use, so you can find them again quickly."
-msgstr "Raye retient les fichiers et les applications que vous utilisez, pour les retrouver vite."
+msgstr "Raye retient les fichiers et les applications que vous utilisez, pour les retrouver rapidement."
 
 #. historyOff
 msgctxt "words:historyOff"
@@ -1402,7 +1399,6 @@ msgctxt "words:desktopPlasmaLine"
 msgid "The full Raye desktop, made to work like Windows: taskbar, Start menu, windows you drag and snap."
 msgstr "Le bureau Raye complet, pensé pour fonctionner comme Windows : barre des tâches, menu Démarrer, fenêtres qu'on déplace et qu'on aligne."
 
-# Machine translation (2026-12), please review.
 #. desktopHyprland
 msgctxt "words:desktopHyprland"
 msgid "Hyprland"
@@ -1411,14 +1407,13 @@ msgstr "Hyprland"
 #. desktopHyprlandLine
 msgctxt "words:desktopHyprlandLine"
 msgid "A tiling desktop: windows line up side by side on their own, and you do most things with the keyboard. For people who already know Hyprland."
-msgstr "Un bureau en mosaïque : les fenêtres se rangent côte à côte d'elles-mêmes et presque tout se fait au clavier. Pour ceux qui connaissent déjà Hyprland."
+msgstr "Un bureau en mosaïque : les fenêtres s'organisent automatiquement côte à côte et presque tout se fait au clavier. Pour ceux qui connaissent déjà Hyprland."
 
 #. desktopBoth
 msgctxt "words:desktopBoth"
 msgid "KDE Plasma stays installed too. You can switch between the two on the sign-in screen."
 msgstr "KDE Plasma reste installé lui aussi. Vous pourrez passer de l'un à l'autre sur l'écran de connexion."
 
-# Machine translation (2026-12), please review.
 #. desktopStandard
 msgctxt "words:desktopStandard"
 msgid "KDE Plasma (standard)"
@@ -1442,7 +1437,7 @@ msgstr "Raye télécharge Hyprland pendant l'installation, restez donc connecté
 #. readyTitle
 msgctxt "words:readyTitle"
 msgid "Ready to install"
-msgstr "Prêt pour l'installation"
+msgstr "Prêt à installer"
 
 #. readyText
 msgctxt "words:readyText"
@@ -1557,7 +1552,7 @@ msgstr "Masquer les détails du disque"
 #. installingTitle
 msgctxt "words:installingTitle"
 msgid "Installing Raye"
-msgstr "Installation de Raye"
+msgstr "Installation de Raye en cours"
 
 #. installingText
 msgctxt "words:installingText"
@@ -1687,7 +1682,7 @@ msgstr "Il n'y a pas assez de place sur ce disque"
 #. failedBrokenTitle
 msgctxt "words:failedBrokenTitle"
 msgid "The disk stopped working"
-msgstr "Le disque a cessé de fonctionner"
+msgstr "Le disque ne répond plus"
 
 #. failedMediumTitle
 msgctxt "words:failedMediumTitle"
@@ -1779,65 +1774,55 @@ msgctxt "words:failedMedium"
 msgid "Raye couldn't read the USB stick it started from: it may have been written badly or be worn out. Write the stick again, on another one if you can, and start over."
 msgstr "La clé USB de démarrage n'a pas pu être lue correctement : mal écrite ou usée, sans doute. Écrivez-la de nouveau, sur une autre clé si possible, et recommencez."
 
-# Machine translation (2026-12), please review.
 #. failedDiskFull
 msgctxt "words:failedDiskFull"
 msgid "The disk you picked doesn't have enough room. Free some space on it, or start over and pick another disk or a bigger part of this one."
-msgstr "Le disque choisi n'a pas assez de place. Libérez de l'espace, ou recommencez en choisissant un autre disque ou une plus grande partie de celui-ci."
+msgstr "Le disque que vous avez sélectionné ne dispose pas de suffisamment d'espace. Libérez de l'espace ou recommencez en choisissant un autre disque ou une partition plus grande sur celui-ci."
 
-# Machine translation (2026-12), please review.
 #. failedDiskBroken
 msgctxt "words:failedDiskBroken"
 msgid "The disk you picked stopped working while Raye was being written. If it is an external disk, check its cable. If it happens again, the disk may be failing: save what matters on it and try another one."
-msgstr "Le disque choisi a cessé de répondre pendant l'écriture de Raye. S'il est externe, vérifiez son câble. Si cela se reproduit, il est peut-être en fin de vie : sauvegardez ce qui compte et essayez un autre disque."
+msgstr "Le disque que vous avez sélectionné a cessé de fonctionner pendant l'écriture de Raye. S'il s'agit d'un disque externe, vérifiez son câble. Si le problème se reproduit, le disque est peut-être défectueux : sauvegardez les données importantes qu'il contient et essayez avec un autre disque."
 
-# Machine translation (2026-12), please review.
 #. failedMemory
 msgctxt "words:failedMemory"
 msgid "Your PC ran out of memory during the install. Close everything else, or restart from the USB stick, and try again."
-msgstr "Votre PC a manqué de mémoire pendant l'installation. Fermez tout le reste, ou redémarrez depuis la clé USB, et réessayez."
+msgstr "Votre PC a manqué de mémoire pendant l'installation. Fermez les autres applications ou redémarrez depuis la clé USB, puis réessayez."
 
-# Machine translation (2026-12), please review.
 #. tryAgain
 msgctxt "words:tryAgain"
 msgid "Try again"
 msgstr "Réessayer"
 
-# Machine translation (2026-12), please review.
 #. saveLog
 msgctxt "words:saveLog"
 msgid "Save the log"
 msgstr "Enregistrer le journal"
 
-# Machine translation (2026-12), please review.
 #. saveLogDone
 msgctxt "words:saveLogDone"
 msgid "The log is saved on your USB stick (%1)."
 msgstr "Le journal est enregistré sur votre clé USB (%1)."
 
-# Machine translation (2026-12), please review.
 #. saveLogNone
 msgctxt "words:saveLogNone"
 msgid "Plug in another USB stick, then choose Save the log again. The stick Raye started from can't be written to."
-msgstr "Branchez une autre clé USB, puis choisissez de nouveau Enregistrer le journal. La clé de démarrage de Raye ne peut pas être modifiée."
+msgstr "Branchez une autre clé USB, puis sélectionnez à nouveau « Enregistrer le journal ». La clé USB utilisée pour démarrer Raye ne permet pas l'écriture."
 
-# Machine translation (2026-12), please review.
 #. saveLogFailed
 msgctxt "words:saveLogFailed"
 msgid "The log couldn't be saved. Try another USB stick."
-msgstr "Le journal n'a pas pu être enregistré. Essayez une autre clé USB."
+msgstr "Impossible d'enregistrer le journal. Essayez avec une autre clé USB."
 
-# Machine translation (2026-12), please review.
 #. failedFilesWait
 msgctxt "words:failedFilesWait"
 msgid "Your files are safe on the partition named raye_files of this disk. Don't erase this disk before you have copied them somewhere else."
-msgstr "Vos fichiers sont en sécurité sur la partition nommée raye_files de ce disque. N'effacez pas ce disque avant de les avoir copiés ailleurs."
+msgstr "Vos fichiers sont conservés sur la partition `raye_files` de ce disque. N'effacez pas ce disque avant d'avoir copié vos fichiers ailleurs."
 
-# Machine translation (2026-12), please review.
 #. readyBadStick
 msgctxt "words:readyBadStick"
 msgid "This USB stick is damaged: its files don't match the original. Raye can't be installed from it. Write the stick again, on another one if you can."
-msgstr "Cette clé USB est abîmée : ses fichiers ne correspondent pas à l'original. Raye ne peut pas être installé depuis celle-ci. Écrivez-la de nouveau, sur une autre clé si possible."
+msgstr "Cette clé USB est corrompue : ses fichiers ne correspondent pas à l'original. Raye ne peut pas être installé depuis celle-ci. Recréez la clé USB, si possible sur un autre support."
 
 #. licences
 msgctxt "words:licences"
@@ -1854,19 +1839,16 @@ msgctxt "words:hardwareSummaryTitle"
 msgid "Hardware check"
 msgstr "Vérification du matériel"
 
-# Machine translation (2026-12), please review.
 #. hardwareSummaryLine
 msgctxt "words:hardwareSummaryLine"
 msgid "%1 · %2 · %3"
 msgstr "%1 · %2 · %3"
 
-# Machine translation (2026-12), please review.
 #. firmwareUefi
 msgctxt "words:firmwareUefi"
 msgid "UEFI"
 msgstr "UEFI"
 
-# Machine translation (2026-12), please review.
 #. firmwareBios
 msgctxt "words:firmwareBios"
 msgid "BIOS"
@@ -1877,7 +1859,6 @@ msgctxt "words:cpuOptimizedReady"
 msgid "x86-64-v3 optimized"
 msgstr "Optimisé x86-64-v3"
 
-# Machine translation (2026-12), please review.
 #. cpuLevelLabel
 msgctxt "words:cpuLevelLabel"
 msgid "x86-64-v%1"
@@ -1898,19 +1879,16 @@ msgctxt "words:diskProbeSummaryTitle"
 msgid "Detected drives"
 msgstr "Disques détectés"
 
-# Machine translation (2026-12), please review.
 #. diskProbeEntry
 msgctxt "words:diskProbeEntry"
 msgid "%1 (%2 · %3)"
 msgstr "%1 (%2 · %3)"
 
-# Machine translation (2026-12), please review.
 #. diskProbePartitions
 msgctxt "words:diskProbePartitions"
 msgid "%1 partitions"
 msgstr "%1 partitions"
 
-# Machine translation (2026-12), please review.
 #. diskProbeOnePartition
 msgctxt "words:diskProbeOnePartition"
 msgid "1 partition"
