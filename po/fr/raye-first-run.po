@@ -17,7 +17,7 @@ msgstr "Notez votre clé de récupération"
 #. why
 msgctxt "words:why"
 msgid "Your disk is encrypted. If you forget its password or move the disk to another PC, this key is the only way to open it. Keep it somewhere other than this PC."
-msgstr "Votre disque est chiffré. Si vous oubliez son mot de passe ou si vous déplacez le disque dans un autre PC, cette clé est le seul moyen de l'ouvrir. Gardez-la ailleurs que sur ce PC."
+msgstr "Votre disque est chiffré. Si vous oubliez son mot de passe ou le branchez sur un autre PC, cette clé sera le seul moyen de déverrouiller le disque. Conservez-la dans un endroit autre que ce PC."
 
 #. copy
 msgctxt "words:copy"
@@ -27,7 +27,7 @@ msgstr "Copier"
 #. copied
 msgctxt "words:copied"
 msgid "Copied"
-msgstr "Copiée"
+msgstr "Copié"
 
 #. save
 msgctxt "words:save"
@@ -37,7 +37,7 @@ msgstr "Enregistrer une copie…"
 #. savedBox
 msgctxt "words:savedBox"
 msgid "I saved my recovery key"
-msgstr "J'ai noté ma clé de récupération"
+msgstr "J'ai enregistré ma clé de récupération"
 
 #. done
 msgctxt "words:done"
@@ -67,7 +67,7 @@ msgstr "Configurer ce PC"
 #. sheetBody
 msgctxt "welcomeWords:sheetBody"
 msgid "Everything here is also in Settings. You can close this page and do it later."
-msgstr "Tout ce qui est ici se trouve aussi dans les paramètres. Vous pouvez fermer cette page et le faire plus tard."
+msgstr "Tout ce qui est présenté ici est également disponible dans les paramètres. Vous pouvez fermer cette page et le faire plus tard."
 
 #. lookHeading
 msgctxt "welcomeWords:lookHeading"
@@ -77,22 +77,22 @@ msgstr "Style du bureau"
 #. driversLine
 msgctxt "welcomeWords:driversLine"
 msgid "For example for your graphics card"
-msgstr "Par exemple pour votre carte graphique"
+msgstr "Par exemple, pour votre carte graphique"
 
 #. updatesLine
 msgctxt "welcomeWords:updatesLine"
 msgid "Fixes that came out after your copy of Raye"
-msgstr "Les corrections parues après votre copie de Raye"
+msgstr "Les correctifs publiés depuis votre version de Raye"
 
 #. appsLine
 msgctxt "welcomeWords:appsLine"
 msgid "Browsers, games, office and music"
-msgstr "Navigateurs, jeux, bureautique et musique"
+msgstr "Navigateurs, jeux, logiciels de bureautique et lecteurs multimédias"
 
 #. accountLine
 msgctxt "welcomeWords:accountLine"
 msgid "Optional, to use your settings on another PC"
-msgstr "Facultatif, pour retrouver vos réglages sur un autre PC"
+msgstr "Facultatif, pour retrouver vos paramètres sur un autre PC"
 
 #. closeWelcome
 msgctxt "welcomeWords:closeWelcome"
@@ -138,7 +138,7 @@ msgstr "Vignettes carrées, Démarrer à gauche"
 #. lookSeven
 msgctxt "welcomeWords:lookSeven"
 msgid "Glass windows, round Start button"
-msgstr "Fenêtres à effet verre, bouton Démarrer rond"
+msgstr "Fenêtres transparentes, bouton Démarrer rond"
 
 #. helpDiscord
 msgctxt "welcomeWords:helpDiscord"
@@ -148,7 +148,7 @@ msgstr "Rejoindre le serveur Discord de Raye"
 #. helpHandbook
 msgctxt "welcomeWords:helpHandbook"
 msgid "Read the handbook"
-msgstr "Lire le manuel"
+msgstr "Consulter le guide"
 
 #. openSettings
 msgctxt "welcomeWords:openSettings"
@@ -158,7 +158,7 @@ msgstr "Ouvrir les paramètres"
 #. openStore
 msgctxt "welcomeWords:openStore"
 msgid "Open the Store"
-msgstr "Ouvrir la boutique"
+msgstr "Ouvrir le magasin d'applications"
 
 #. welcomeSaveError
 msgctxt "welcomeWords:welcomeSaveError"
@@ -168,4 +168,4 @@ msgstr "Impossible d’enregistrer votre progression. Réessayez."
 #. welcomeOpenError
 msgctxt "welcomeWords:welcomeOpenError"
 msgid "Couldn’t open that destination."
-msgstr "Impossible d’ouvrir cette destination."
+msgstr "Impossible d'ouvrir cet emplacement."
