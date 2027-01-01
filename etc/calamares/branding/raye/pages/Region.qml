@@ -263,6 +263,8 @@ RayeFrame {
             }
             Item { Layout.fillWidth: true }
             Text {
+                objectName: "currentTimeZone"
+                Layout.alignment: Qt.AlignVCenter
                 text: S.t(page.lang, "timeZone") + (page.lang === "fr" ? "\u00a0: " : ": ")
                       + page.zone.replace(/^[^/]*\//, "").replace(/_/g, " ")
                 font: Theme.caption

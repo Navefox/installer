@@ -8,6 +8,7 @@
 //  - it spoke of Canadian English after "American English" was picked, and
 //    of "Set flags on 1024MiB fat32 partition to boot".
 import QtQuick
+import QtQuick.Layouts
 import QtTest
 import io.calamares.core 1.0
 import io.calamares.ui 1.0 as Ui
@@ -699,6 +700,12 @@ Item {
             arrive("fr")
             compare(root.config.moves, moves, "the time zone moved for nothing")
             compare(root.config.currentLCCode, "fr_CA.UTF-8")
+        }
+        function test_current_time_zone_label_is_vertically_centered() {
+            const page = region("en")
+            const label = findObject(page, "currentTimeZone")
+            verify(label !== null, "current time zone label is missing")
+            compare(label.Layout.alignment, Qt.AlignVCenter)
         }
 
         // ---- the Done page's button, in French
